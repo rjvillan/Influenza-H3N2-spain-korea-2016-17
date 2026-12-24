@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the article and this repository."
+title: "Influenza A(H3N2) in Spain and Korea, 2016-2017: code and data"
+type: software
+version: "1.0.0"
+date-released: "2026-12-24"
+authors:
+  - family-names: Cortés
+    given-names: Juan Carlos
+    affiliation: "Instituto Universitario de Matemática Multidisciplinar, Universitat Politècnica de València"
+  - family-names: Sánchez
+    given-names: Almudena
+    affiliation: "Instituto Universitario de Matemática Multidisciplinar, Universitat Politècnica de València"
+  - family-names: Villanueva
+    given-names: Rafael J.
+    affiliation: "Instituto Universitario de Matemática Multidisciplinar, Universitat Politècnica de València"
+  - family-names: Lee
+    given-names: Jonggul
+    affiliation: "National Institute for Mathematical Sciences, Daejeon"
+  - family-names: Nah
+    given-names: Kyeongah
+    affiliation: "Busan Center for Medical Mathematics, National Institute for Mathematical Sciences"
+license: MIT
+preferred-citation:
+  type: article
+  title: "A comparison of the 2016-2017 influenza A(H3N2) seasons of Spain and the Republic of Korea with a four-compartment transmission model"
+  authors:
+    - family-names: Cortés
+      given-names: Juan Carlos
+    - family-names: Sánchez
+      given-names: Almudena
+    - family-names: Villanueva
+      given-names: Rafael J.
+    - family-names: Lee
+      given-names: Jonggul
+    - family-names: Nah
+      given-names: Kyeongah
+  year: 2026
+  notes: "Manuscript; journal and DOI to be added."

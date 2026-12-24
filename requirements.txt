@@ -1,0 +1,6 @@
+# Versions with which the results of the article were produced (Python 3.13.12).
+numpy==2.4.4
+scipy==1.18.1
+matplotlib==3.10.8
+pandas==3.0.2
+openpyxl==3.1.5
