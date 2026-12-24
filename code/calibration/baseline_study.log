@@ -1,0 +1,24 @@
+
+baseline_study.py -- linea de base constante, lineal y cuadratica
+----------------------------------------------------------------------------------------------------
+  96 ajustes en 126 s
+
+  base       n par     RMSE     eps     gam   T_g d  R_eff(0) |  con gam<=21: R_eff   deriva
+  --------------------------------------------------------------------------------------------------
+  constant       7   6.5133  3.088   7.000*    3.27    1.2987 |              1.1798     9.2 %
+  linear         8   5.9804  1.750*  7.000*    5.00    1.4793 |              1.4082     4.8 %
+  quadratic      9   5.8680  1.750*  7.000*    5.00    1.4983 |              1.4245     4.9 %
+
+  (* = pegado a una cota de Carrat)
+
+  Linea de base ajustada, por semana ISO:
+     constant     4.68 (40/16) ->   4.68 (04/17) ->   4.68 (20/17)   minimo  +4.68
+     linear       9.14 (40/16) ->   4.59 (04/17) ->   0.03 (20/17)   minimo  +0.03
+     quadratic    6.45 (40/16) ->   8.57 (04/17) ->  -2.39 (20/17)   minimo  -2.39
+     datos        2.20          -> 165.50          ->   0.50
+
+  constant: ataque sobre susceptibles 42.16 %, T_g 3.27 d, r 0.6038/sem
+
+  linear: ataque sobre susceptibles 56.90 %, T_g 5.00 d, r 0.6262/sem
+
+  quadratic: ataque sobre susceptibles 58.17 %, T_g 5.00 d, r 0.6494/sem
