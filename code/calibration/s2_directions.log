@@ -1,0 +1,142 @@
+S2 -- singular directions of the weighted sensitivity matrix at the reference optima (T_g = 4 d)
+
+[ESP]  Reff 1.4400, eps = gam = 3.50, ell 1.18e-09, iota 6.82e-06, a 0.0398, Pi 1631.0
+  A. full model, orbit point s0 = 0.30 (alpha = 1.0):
+    dir   s_k/s_1   s_1/s_k   loadings with |v_j| >= 0.15
+      1   1.0e+00   1.0e+00   beta +0.62  S0 +0.60  gam -0.50
+      2   5.5e-02   1.8e+01   p +0.73  S0 +0.45  beta -0.36  eps -0.35
+      3   6.2e-03   1.6e+02   I0 +0.77  p +0.43  eps +0.35  gam +0.22  beta +0.21
+      4   3.8e-04   2.6e+03   eps +0.65  gam +0.54  I0 -0.38  S0 +0.37
+      5   1.6e-04   6.3e+03   a +0.84  eps +0.33  gam -0.32  beta -0.24
+      6   9.7e-05   1.0e+04   gam +0.56  a +0.53  eps -0.46  beta +0.37  S0 +0.17
+      7   1.0e-09   9.7e+08   L0 +0.93  I0 -0.18  S0 -0.18  p +0.18  beta +0.18
+      8   3.8e-10   2.6e+09   I0 +0.47  S0 +0.47  p -0.47  beta -0.47  L0 +0.36
+     null direction (S0, L0, I0, beta, p) = (+0.4659, +0.3630, +0.4659, -0.4659, -0.4659);  1/sqrt(5) = 0.4472
+     symmetry vector against the span of the last 1 direction(s): angle 5.2779 deg
+     symmetry vector against the span of the last 2 direction(s): angle 0.0000 deg
+  A. full model, orbit point s0 = 0.15 (alpha = 0.5):
+    dir   s_k/s_1   s_1/s_k   loadings with |v_j| >= 0.15
+      1   1.0e+00   1.0e+00   beta +0.62  S0 +0.60  gam -0.50
+      2   5.5e-02   1.8e+01   p +0.73  S0 +0.45  beta -0.36  eps -0.35
+      3   6.2e-03   1.6e+02   I0 +0.77  p +0.43  eps +0.35  gam +0.22  beta +0.21
+      4   3.8e-04   2.6e+03   eps +0.65  gam +0.54  I0 -0.38  S0 +0.37
+      5   1.6e-04   6.3e+03   a +0.84  eps +0.33  gam -0.32  beta -0.24
+      6   9.7e-05   1.0e+04   gam +0.56  a +0.53  eps -0.46  beta +0.37  S0 +0.17
+      7   1.0e-09   9.7e+08   L0 +0.93  I0 -0.18  S0 -0.18  p +0.18  beta +0.18
+      8   3.8e-10   2.6e+09   I0 +0.47  S0 +0.47  p -0.47  beta -0.47  L0 +0.36
+     null direction (S0, L0, I0, beta, p) = (+0.4659, +0.3630, +0.4659, -0.4659, -0.4659);  1/sqrt(5) = 0.4472
+     symmetry vector against the span of the last 1 direction(s): angle 5.2779 deg
+     symmetry vector against the span of the last 2 direction(s): angle 0.0000 deg
+  A. full model, orbit point s0 = 0.60 (alpha = 2.0):
+    dir   s_k/s_1   s_1/s_k   loadings with |v_j| >= 0.15
+      1   1.0e+00   1.0e+00   beta +0.62  S0 +0.60  gam -0.50
+      2   5.5e-02   1.8e+01   p +0.73  S0 +0.45  beta -0.36  eps -0.35
+      3   6.2e-03   1.6e+02   I0 +0.77  p +0.43  eps +0.35  gam +0.22  beta +0.21
+      4   3.8e-04   2.6e+03   eps +0.65  gam +0.54  I0 -0.38  S0 +0.37
+      5   1.6e-04   6.3e+03   a +0.84  eps +0.33  gam -0.32  beta -0.24
+      6   9.7e-05   1.0e+04   gam +0.56  a +0.53  eps -0.46  beta +0.37  S0 +0.17
+      7   1.0e-09   9.7e+08   L0 +0.93  I0 -0.18  S0 -0.18  p +0.18  beta +0.18
+      8   3.8e-10   2.6e+09   I0 +0.47  S0 +0.47  p -0.47  beta -0.47  L0 +0.36
+     null direction (S0, L0, I0, beta, p) = (+0.4659, +0.3630, +0.4659, -0.4659, -0.4659);  1/sqrt(5) = 0.4472
+     symmetry vector against the span of the last 1 direction(s): angle 5.2779 deg
+     symmetry vector against the span of the last 2 direction(s): angle 0.0000 deg
+  B. reduced model at the optimum:
+    dir   s_k/s_1   s_1/s_k   loadings with |v_j| >= 0.15
+      1   1.0e+00   1.0e+00   Reff +0.96  eps +0.19  gam +0.18
+      2   7.2e-02   1.4e+01   Pi +0.88  eps -0.32  gam -0.32
+      3   9.5e-03   1.1e+02   iota +0.78  gam +0.40  Pi +0.34  eps +0.32  Reff -0.17
+      4   4.9e-04   2.0e+03   iota +0.61  eps -0.58  gam -0.38  Pi -0.32  Reff +0.17
+      5   2.6e-04   3.8e+03   a +0.75  gam -0.48  eps +0.46
+      6   1.7e-04   6.0e+03   a +0.66  gam +0.58  eps -0.46
+      7   1.8e-09   5.6e+08   ell +1.00
+  B'. reduced model at a second point: ell = iota = 3.41e-06 (chi2 84.0 against 76.4 at the optimum):
+    dir   s_k/s_1   s_1/s_k   loadings with |v_j| >= 0.15
+      1   1.0e+00   1.0e+00   Reff +0.96  eps +0.19  gam +0.19
+      2   7.3e-02   1.4e+01   Pi +0.88  eps -0.32  gam -0.32
+      3   8.1e-03   1.2e+02   iota +0.49  gam +0.46  eps +0.44  ell +0.41  Pi +0.39  Reff -0.19
+      4   4.1e-04   2.5e+03   iota +0.58  ell +0.48  eps -0.48  gam -0.32  Pi -0.27
+      5   2.6e-04   3.8e+03   a +0.74  eps +0.48  gam -0.47
+      6   1.6e-04   6.1e+03   a +0.66  gam +0.57  eps -0.46
+      7   2.9e-06   3.5e+05   ell +0.77  iota -0.64
+  A'. full model at that second point (s0 = 0.3):
+    dir   s_k/s_1   s_1/s_k   loadings with |v_j| >= 0.15
+      1   1.0e+00   1.0e+00   beta +0.62  S0 +0.60  gam -0.50
+      2   5.6e-02   1.8e+01   p +0.73  S0 +0.45  beta -0.36  eps -0.36
+      3   5.3e-03   1.9e+02   p +0.49  I0 +0.48  eps +0.47  L0 +0.40  gam +0.25  beta +0.24  S0 -0.16
+      4   3.5e-04   2.8e+03   eps +0.55  gam +0.55  S0 +0.44  I0 -0.33  L0 -0.27
+      5   1.6e-04   6.4e+03   a +0.85  eps +0.34  gam -0.30  beta -0.26
+      6   9.6e-05   1.0e+04   gam +0.55  a +0.53  eps -0.47  beta +0.40
+      7   1.8e-06   5.5e+05   L0 +0.74  I0 -0.67
+      8   4.1e-10   2.4e+09   I0 +0.45  beta -0.45  p -0.45  S0 +0.45  L0 +0.45
+     null direction (S0, L0, I0, beta, p) = (+0.4472, +0.4472, +0.4472, -0.4472, -0.4472);  1/sqrt(5) = 0.4472
+
+[ROK]  Reff 1.8905, eps = gam = 3.50, ell 2.51e-12, iota 9.74e-11, a 0.0842, Pi 178.3
+  A. full model, orbit point s0 = 0.30 (alpha = 1.0):
+    dir   s_k/s_1   s_1/s_k   loadings with |v_j| >= 0.15
+      1   1.0e+00   1.0e+00   beta +0.63  S0 +0.61  gam -0.45  eps +0.18
+      2   3.7e-02   2.7e+01   p +0.77  S0 +0.47  beta -0.33  eps -0.27
+      3   2.3e-03   4.4e+02   a +0.86  I0 +0.43  beta +0.19
+      4   1.8e-03   5.5e+02   I0 +0.71  a -0.51  beta +0.33  p +0.22  gam +0.21  S0 -0.18
+      5   6.3e-04   1.6e+03   eps +0.92  gam +0.31  p +0.21
+      6   2.3e-04   4.3e+03   gam +0.81  S0 +0.34  beta +0.31  I0 -0.23  p -0.21  eps -0.20
+      7   3.4e-10   3.0e+09   L0 +0.68  beta -0.37  p -0.37  S0 +0.37  I0 +0.36
+      8   2.8e-10   3.6e+09   L0 +0.73  I0 -0.36  S0 -0.34  p +0.34  beta +0.34
+     null direction (S0, L0, I0, beta, p) = (+0.3367, -0.7299, +0.3567, -0.3367, -0.3367);  1/sqrt(5) = 0.4472
+     symmetry vector against the span of the last 1 direction(s): angle 73.4538 deg
+     symmetry vector against the span of the last 2 direction(s): angle 0.0000 deg
+  A. full model, orbit point s0 = 0.15 (alpha = 0.5):
+    dir   s_k/s_1   s_1/s_k   loadings with |v_j| >= 0.15
+      1   1.0e+00   1.0e+00   beta +0.63  S0 +0.61  gam -0.45  eps +0.18
+      2   3.7e-02   2.7e+01   p +0.77  S0 +0.47  beta -0.33  eps -0.27
+      3   2.3e-03   4.4e+02   a +0.86  I0 +0.43  beta +0.19
+      4   1.8e-03   5.5e+02   I0 +0.71  a -0.51  beta +0.33  p +0.22  gam +0.21  S0 -0.18
+      5   6.3e-04   1.6e+03   eps +0.92  gam +0.31  p +0.21
+      6   2.3e-04   4.3e+03   gam +0.81  S0 +0.34  beta +0.31  I0 -0.23  p -0.21  eps -0.20
+      7   3.4e-10   3.0e+09   L0 +0.68  beta -0.37  p -0.37  S0 +0.37  I0 +0.36
+      8   2.8e-10   3.6e+09   L0 +0.73  I0 -0.36  S0 -0.34  p +0.34  beta +0.34
+     null direction (S0, L0, I0, beta, p) = (+0.3367, -0.7299, +0.3567, -0.3367, -0.3367);  1/sqrt(5) = 0.4472
+     symmetry vector against the span of the last 1 direction(s): angle 73.4538 deg
+     symmetry vector against the span of the last 2 direction(s): angle 0.0000 deg
+  A. full model, orbit point s0 = 0.60 (alpha = 2.0):
+    dir   s_k/s_1   s_1/s_k   loadings with |v_j| >= 0.15
+      1   1.0e+00   1.0e+00   beta +0.63  S0 +0.61  gam -0.45  eps +0.18
+      2   3.7e-02   2.7e+01   p +0.77  S0 +0.47  beta -0.33  eps -0.27
+      3   2.3e-03   4.4e+02   a +0.86  I0 +0.43  beta +0.19
+      4   1.8e-03   5.5e+02   I0 +0.71  a -0.51  beta +0.33  p +0.22  gam +0.21  S0 -0.18
+      5   6.3e-04   1.6e+03   eps +0.92  gam +0.31  p +0.21
+      6   2.3e-04   4.3e+03   gam +0.81  S0 +0.34  beta +0.31  I0 -0.23  p -0.21  eps -0.20
+      7   3.4e-10   3.0e+09   L0 +0.68  beta -0.37  p -0.37  S0 +0.37  I0 +0.36
+      8   2.8e-10   3.6e+09   L0 +0.73  I0 -0.36  S0 -0.34  p +0.34  beta +0.34
+     null direction (S0, L0, I0, beta, p) = (+0.3367, -0.7299, +0.3567, -0.3367, -0.3367);  1/sqrt(5) = 0.4472
+     symmetry vector against the span of the last 1 direction(s): angle 73.4538 deg
+     symmetry vector against the span of the last 2 direction(s): angle 0.0000 deg
+  B. reduced model at the optimum:
+    dir   s_k/s_1   s_1/s_k   loadings with |v_j| >= 0.15
+      1   1.0e+00   1.0e+00   Reff +0.92  eps +0.27  gam +0.27
+      2   4.3e-02   2.3e+01   Pi +0.96  eps -0.19  gam -0.18
+      3   3.3e-03   3.0e+02   a +0.87  iota +0.41  gam +0.24
+      4   2.7e-03   3.7e+02   iota +0.71  a -0.48  gam +0.46  eps -0.18
+      5   8.8e-04   1.1e+03   eps +0.91  Reff -0.31  Pi +0.24
+      6   3.3e-04   3.0e+03   gam +0.78  iota -0.56  eps -0.17  Reff -0.16
+      7   3.8e-10   2.6e+09   ell +1.00
+  B'. reduced model at a second point: ell = iota = 5.00e-11 (chi2 101.2 against 95.2 at the optimum):
+    dir   s_k/s_1   s_1/s_k   loadings with |v_j| >= 0.15
+      1   1.0e+00   1.0e+00   Reff +0.92  eps +0.27  gam +0.27
+      2   4.3e-02   2.3e+01   Pi +0.96  eps -0.19  gam -0.18
+      3   3.2e-03   3.1e+02   a +0.97
+      4   2.2e-03   4.5e+02   gam +0.62  iota +0.58  ell +0.42  a -0.23  eps -0.16
+      5   8.8e-04   1.1e+03   eps +0.92  Reff -0.30  Pi +0.24
+      6   3.0e-04   3.3e+03   gam +0.70  iota -0.55  ell -0.40  eps -0.16
+      7   5.0e-10   2.0e+09   ell +0.81  iota -0.59
+  A'. full model at that second point (s0 = 0.3):
+    dir   s_k/s_1   s_1/s_k   loadings with |v_j| >= 0.15
+      1   1.0e+00   1.0e+00   beta +0.63  S0 +0.61  gam -0.45  eps +0.19
+      2   3.7e-02   2.7e+01   p +0.77  S0 +0.47  beta -0.32  eps -0.27
+      3   2.2e-03   4.5e+02   a +0.96  I0 +0.16
+      4   1.5e-03   6.6e+02   I0 +0.57  beta +0.43  L0 +0.42  p +0.32  gam +0.29  a -0.26  S0 -0.24
+      5   6.3e-04   1.6e+03   eps +0.92  gam +0.29  p +0.18  beta -0.15
+      6   2.4e-04   4.2e+03   gam +0.79  S0 +0.37  beta +0.27  p -0.25  eps -0.21  I0 -0.20
+      7   5.5e-10   1.8e+09   I0 +0.77  L0 -0.50  S0 +0.23  beta -0.23  p -0.23
+      8   3.6e-10   2.8e+09   L0 +0.73  beta -0.39  p -0.39  S0 +0.39
+     null direction (S0, L0, I0, beta, p) = (+0.3852, +0.7330, +0.1323, -0.3852, -0.3852);  1/sqrt(5) = 0.4472
+

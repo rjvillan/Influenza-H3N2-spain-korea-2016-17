@@ -1,0 +1,14 @@
+Caja definitiva (ell, iota >= 1e-12)
+
+C. DENOMINADOR COREANO: y' = y (1 + kappa f)
+   kappa 0.00: r = 1.3124 (-0.00 %)  Reff = 1.8905 (+0.00 %)
+   kappa 0.10: r = 1.3453 (+2.51 %)  Reff = 1.9165 (+1.37 %)
+   kappa 0.25: r = 1.3899 (+5.91 %)  Reff = 1.9520 (+3.25 %)
+   kappa 0.50: r = 1.4541 (+10.80 %)  Reff = 2.0035 (+5.98 %)
+
+D. MAPA DE OBSERVACION 'INSTANT' (variante B, series ponderadas)
+   ESP: r = 0.6997 (-0.04 %)  Reff = 1.4398 (-0.01 %)   (integral: 0.7000, 1.4400)
+   ROK: r = 1.3140 (+0.13 %)  Reff = 1.8918 (+0.07 %)   (integral: 1.3124, 1.8905)
+
+F. TRUNCAR COREA (cruda, 27 semanas) EN VEZ DE PONDERAR
+   truncada: r = 1.0642  Reff = 1.7006   (ponderada, caja definitiva: 1.3124, 1.8905)

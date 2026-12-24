@@ -1,0 +1,24 @@
+
+window_study.py -- que aporta cada tramo de la serie
+----------------------------------------------------------------------------------------------------------
+  120 ajustes en 123 s
+
+  ventana                              n     RMSE  R_eff(0)  T_g dias              con gamma <= 21
+  --------------------------------------------------------------------------------------------------------
+  completa            40/16-20/17     33   6.5133    1.2987     3.267   R_eff 1.1798  T_g  2.03  deriva   9.2 %
+  sin cola inicial    49/16-20/17     24   5.3241    1.4624     5.000   R_eff 1.3935  T_g  4.33  deriva   4.7 %
+  sin cola final      40/16-08/17     21   7.2105    1.4937     5.000   R_eff 1.4194  T_g  4.33  deriva   5.0 %
+  sin ninguna cola    49/16-08/17     12   7.4174    1.4667     5.000   R_eff 1.3993  T_g  4.33  deriva   4.6 %
+  crecimiento y pico  49/16-04/17      8   7.3006    1.4437     5.000   R_eff 1.3734  T_g  4.33  deriva   4.9 %
+
+  La columna 'deriva' es lo que importa: cuanto se mueve R_eff(0)
+  al soltar una cota que no cuesta error. Es la parte de R_eff(0)
+  que pone la caja de Carrat y no ponen los datos.
+
+  ventana                             ataque sobre susceptibles    con gamma <= 21
+  ----------------------------------------------------------------------------------
+  completa            40/16-20/17                        42.16 %             28.85 %
+  sin cola inicial    49/16-20/17                        55.74 %             50.58 %
+  sin cola final      40/16-08/17                        57.86 %             52.60 %
+  sin ninguna cola    49/16-08/17                        56.04 %             51.04 %
+  crecimiento y pico  49/16-04/17                        54.40 %             48.92 %

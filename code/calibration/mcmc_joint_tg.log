@@ -1,0 +1,13 @@
+4 cadenas conjuntas (128 walkers x 3000 pasos, 11 parametros, T_g comun) en 3523 s
+
+cadena 101: aceptacion 0.24, R-hat(cociente) 0.998, 51,200 muestras, caminantes excluidos 0; cociente mediana 1.299 IC95 [1.191, 1.395]
+cadena 102: aceptacion 0.24, R-hat(cociente) 0.985, 51,200 muestras, caminantes excluidos 0; cociente mediana 1.298 IC95 [1.185, 1.391]
+cadena 103: aceptacion 0.24, R-hat(cociente) 1.010, 51,200 muestras, caminantes excluidos 0; cociente mediana 1.301 IC95 [1.182, 1.393]
+cadena 104: aceptacion 0.24, R-hat(cociente) 1.001, 51,200 muestras, caminantes excluidos 0; cociente mediana 1.295 IC95 [1.186, 1.393]
+
+TODAS (204,800 muestras):
+   T_g comun posterior: mediana 3.98 d  IC95 [2.49, 4.48] (prior U[2.0, 4.5])
+   Reff ESP: mediana 1.440  IC95 [1.263, 1.518]
+   Reff ROK: mediana 1.876  IC95 [1.504, 2.072]
+   cociente Reff ROK/ESP (T_g comun): mediana 1.298  IC95 [1.185, 1.393]  P(cociente <= 1) = 0.0000
+   (referencia mcmc4.log, T_g independiente por pais: 1.395 [1.103, 1.639])

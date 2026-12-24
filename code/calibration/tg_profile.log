@@ -1,0 +1,20 @@
+
+tg_profile.py -- perfil sobre T_g y test de biologia comun (chi2 ponderado)
+------------------------------------------------------------------------------------------
+  perfil T_g: 72 ajustes en 254 s
+
+  ESP: chi2 minimo 68.7 en T_g = 1.5 d
+     T_g 95 %: nominal [1.5, 2.5] d   inflado x phi [1.5, 4.5] d
+     T_g : delta chi2 : r : Reff  ->  1.5:0.0:0.687:1.153  2.0:1.5:0.690:1.207  2.5:3.1:0.693:1.263  3.0:4.6:0.695:1.320  3.5:6.2:0.698:1.379  4.0:7.7:0.700:1.440  4.5:9.3:0.702:1.502  5.0:10.9:0.705:1.567  5.5:12.4:0.707:1.632  6.0:14.0:0.709:1.700  7.0:17.1:0.713:1.840  8.0:20.1:0.717:1.987
+
+  ROK: chi2 minimo 102.4 en T_g = 8.0 d
+     T_g 95 %: nominal [7.0, 8.0] d   inflado x phi [5.5, 8.0] d
+     T_g : delta chi2 : r : Reff  ->  1.5:57.7:1.018:1.230  2.0:43.6:1.052:1.323  2.5:34.3:1.076:1.421  3.0:27.6:1.096:1.525  3.5:22.4:1.111:1.633  4.0:18.2:1.124:1.745  4.5:14.7:1.134:1.862  5.0:11.7:1.143:1.983  5.5:9.1:1.151:2.109  6.0:6.9:1.158:2.239  7.0:3.1:1.169:2.511  8.0:0.0:1.179:2.801
+
+  test de biologia comun: 24 ajustes en 276 s
+     ESP  : chi2 =     66.2   eps = 21.000  gam = 21.000  T_g = 0.67 d  Reff_ESP = 1.066
+     ROK  : chi2 =    105.4   eps = 1.750  gam = 2.333  T_g = 7.00 d  Reff_ROK = 2.508
+     JOINT: chi2 =    192.0   eps = 2.309  gam = 2.333  T_g = 6.03 d  Reff_ESP = 1.704  Reff_ROK = 2.247
+
+     LR = chi2(conjunto) - chi2(ESP) - chi2(ROK) = 20.4   frente a 5,99 (nominal) y 15.5 (inflado, phi conjunto 2.59)
+     -> biologia comun RECHAZADA al 5 % con el umbral inflado; rechazada con el nominal

@@ -1,0 +1,5 @@
+ESP: cobertura EN muestra de la banda predictiva 95 %: 94 % (33 semanas)
+ROK: cobertura EN muestra de la banda predictiva 95 %: 94 % (53 semanas)
+ESP: cobertura FUERA de muestra (1 de cada 4 semanas excluidas del ajuste): 7/8 = 88 %  (nominal 95 %)
+ROK: cobertura FUERA de muestra (1 de cada 4 semanas excluidas del ajuste): 13/13 = 100 %  (nominal 95 %)
+bandas guardadas en posterior_bands.npz

@@ -1,0 +1,3 @@
+ESP: cut posterior (512,000 samples, 3000 drawn): in-sample coverage of the 95 % predictive band 31/33 = 94 %  (variant B: 94 %); mean predictive band width cut/variant B = 1.004
+ROK: cut posterior (512,000 samples, 3000 drawn): in-sample coverage of the 95 % predictive band 50/53 = 94 %  (variant B: 94 %); mean predictive band width cut/variant B = 1.003
+saved posterior_bands_cut.npz

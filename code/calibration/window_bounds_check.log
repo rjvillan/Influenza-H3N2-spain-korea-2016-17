@@ -1,0 +1,6 @@
+  ventana                   eps  1/eps d      gam  1/gam d   cotas
+  completa               3.0878     2.27   7.0000     1.00   eps interior       , gam EN COTA SUPERIOR
+  sin cola inicial       1.7500     4.00   7.0000     1.00   eps EN COTA INFERIOR, gam EN COTA SUPERIOR
+  crecim.+pico           1.7500     4.00   7.0000     1.00   eps EN COTA INFERIOR, gam EN COTA SUPERIOR
+
+  cotas de Carrat: eps en [1.75, 14.00]  gam en [2.33, 7.00]

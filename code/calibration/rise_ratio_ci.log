@@ -1,0 +1,16 @@
+Calculation 3, part 3: ratio intervals coherent with the per-country t intervals
+  ESP 5-50 %: ISO 47/2016-51/2016, n=5, df=3: r=0.434 se=0.0386 t-interval [0.311; 0.557]
+  NHIS 2-50 %: ISO 47/2016-49/2016, n=3, df=1: r=1.283 se=0.0398 t-interval [0.777; 1.789]
+  NHIS 5-70 %: ISO 48/2016-50/2016, n=3, df=1: r=1.026 se=0.1086 t-interval [-0.355; 2.406]
+
+  ratio NHIS(2-50 %)/ESP(5-50 %) = 1.283/0.434 = 2.96   (SLIR 1.90)
+    (0) published method, normal 1.96 on delta SE:        [2.46; 3.56]   <- incoherent with t intervals
+    (1) delta on log scale, t with Satterthwaite df=3.6: [2.25; 3.89]
+    (2) Monte Carlo from each t (df 3 and 1): median 2.96, [1.65; 4.96]; draws with r_K <= 0: 0.99 %
+    (3) JC, log half-widths in quadrature:                 [1.78; 4.92]
+
+  ratio NHIS(5-70 %)/ESP(5-50 %) = 1.026/0.434 = 2.37   (SLIR 1.90)
+    (0) published method, normal 1.96 on delta SE:        [1.80; 3.10]   <- incoherent with t intervals
+    (1) delta on log scale, t with Satterthwaite df=2.5: [1.44; 3.88]
+    (2) Monte Carlo from each t (df 3 and 1): median 2.37, [-0.91; 6.05]; draws with r_K <= 0: 3.35 %
+    (3) JC, log half-widths in quadrature:                 [nan; nan]

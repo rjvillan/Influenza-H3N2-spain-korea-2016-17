@@ -1,0 +1,15 @@
+S4 -- (1) parametric bootstrap of Spain, (2) births and deaths on
+
+  reference refit (box ell, iota >= 1e-12): chi2 = 76.40, phi = 2.729, r = 0.7000, Reff = 1.4400
+     fresh sweep seed 6000: chi2 = 76.40, r = 0.7000, Reff = 1.4400
+     fresh sweep seed 6001: chi2 = 76.40, r = 0.7000, Reff = 1.4400
+  bootstrap: 500 refits in 931 s, 500 usable
+    r    median 0.7016  IC95 [0.6780, 0.7246]  sd 0.0120
+    Reff median 1.4411  IC95 [1.4250, 1.4569]  sd 0.0082
+    (profile at T_g = 4 d, threshold 3.84 phi: Reff [1.42; 1.47], draft Table 4; nominal 3.84: noise.log [1.419; 1.461] with the 1e-9 box)
+
+  births and deaths (full parametrisation, S0 = s0 N, eps = gam = 3.5):
+    ESP s0 = 0.3:  off: chi2 76.40 Reff 1.4400 r 0.7000 | on: chi2 77.20 Reff 1.4347 r 0.6923 | dReff -0.37 %  dr -1.11 %
+    ESP s0 = 0.6:  off: chi2 76.40 Reff 1.4400 r 0.7000 | on: chi2 76.81 Reff 1.4387 r 0.6981 | dReff -0.09 %  dr -0.27 %
+    ROK s0 = 0.3:  off: chi2 95.22 Reff 1.8905 r 1.3124 | on: chi2 94.85 Reff 1.8814 r 1.3008 | dReff -0.48 %  dr -0.88 %
+    ROK s0 = 0.6:  off: chi2 95.22 Reff 1.8905 r 1.3124 | on: chi2 95.03 Reff 1.8881 r 1.3093 | dReff -0.13 %  dr -0.23 %

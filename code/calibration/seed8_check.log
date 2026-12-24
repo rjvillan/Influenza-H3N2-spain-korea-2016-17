@@ -1,0 +1,53 @@
+ajustes de referencia en 542 s
+semilla 8 (tal como la deja el protocolo): chi2 105.4398  Reff 1.79617  r 1.19074  ell 4.94e-10 iota 2.60e-10 a 0.0820 Pi 179.42
+    z = eps=0.958697  Reff0=0.288037  ell=0.299347  iota=0.268306  a=0.016408  Pi=0.313466
+optimo global (semilla 1): chi2 95.2228  Reff 1.89052  r 1.31237  ell 1.14e-10 iota 1.67e-11 a 0.0842 Pi 178.34
+    z = eps=0.028869  Reff0=0.309005  ell=0.228364  iota=0.135777  a=0.016832  Pi=0.312813
+
+[1] TRF desde z8: status 0 (The maximum number of function evaluations is exceeded.), nfev 400, optimality 3.616e+01
+    active_mask: {'eps': np.int64(0), 'Reff0': np.int64(0), 'ell': np.int64(0), 'iota': np.int64(0), 'a': np.int64(0), 'Pi': np.int64(0)}
+    gradiente de chi2 (por coordenada): {'eps': np.float64(0.0), 'Reff0': np.float64(-569.6121), 'ell': np.float64(65.8224), 'iota': np.float64(46.3636), 'a': np.float64(163.3475), 'Pi': np.float64(14.5243)}
+    norma del gradiente proyectado: 5.982e+02
+[2] tras 10 x 5000 evaluaciones mas: chi2 95.2228  Reff 1.89052  r 1.31237  ell 6.73e-11 iota 5.03e-11 a 0.0842 Pi 178.34
+    z = eps=0.958697  Reff0=0.309005  ell=0.203130  iota=0.189076  a=0.016832  Pi=0.312813
+
+[3] coordenadas libres (no en cota): ['eps', 'Reff0', 'ell', 'iota', 'a', 'Pi']
+    autovalores Hessiano FD de chi2: [0.00000000e+00 1.02990800e+03 1.68078200e+03 3.71826710e+04
+ 1.52820119e+05 6.03222060e+06]
+    autovalores 2 J^T J (Gauss-Newton): [0.00000000e+00 0.00000000e+00 1.65235200e+03 3.72038110e+04
+ 1.52810391e+05 5.80284471e+06]
+
+[4] 24 reinicios perturbados (sigma 0.02 en z) desde z8:
+    seed 100: chi2 inicial   518.096 -> final   95.2476  Reff 1.8855
+    seed 101: chi2 inicial  9229.854 -> final   95.2228  Reff 1.8905
+    seed 102: chi2 inicial 27786.092 -> final   95.2290  Reff 1.8880
+    seed 103: chi2 inicial  1671.493 -> final   95.2228  Reff 1.8905
+    seed 104: chi2 inicial   399.696 -> final   95.2228  Reff 1.8905
+    seed 105: chi2 inicial 10151.847 -> final   95.2228  Reff 1.8905
+    seed 106: chi2 inicial   287.093 -> final   95.2228  Reff 1.8905
+    seed 107: chi2 inicial  7767.637 -> final   95.2228  Reff 1.8905
+    seed 108: chi2 inicial   341.920 -> final   95.2228  Reff 1.8905
+    seed 109: chi2 inicial  2154.733 -> final   95.2228  Reff 1.8905
+    seed 110: chi2 inicial   238.451 -> final   95.2305  Reff 1.8877
+    seed 111: chi2 inicial  3585.490 -> final   95.2230  Reff 1.8901
+    seed 112: chi2 inicial  3101.630 -> final   95.2228  Reff 1.8905
+    seed 113: chi2 inicial   723.433 -> final   95.2228  Reff 1.8905
+    seed 114: chi2 inicial   178.666 -> final   95.2228  Reff 1.8905
+    seed 115: chi2 inicial  6113.438 -> final   95.2228  Reff 1.8905
+    seed 116: chi2 inicial   177.222 -> final   95.2229  Reff 1.8902
+    seed 117: chi2 inicial  1479.928 -> final   95.2228  Reff 1.8904
+    seed 118: chi2 inicial   245.016 -> final   95.2228  Reff 1.8905
+    seed 119: chi2 inicial  8393.824 -> final   95.2228  Reff 1.8905
+    seed 120: chi2 inicial  1030.771 -> final   95.2228  Reff 1.8905
+    seed 121: chi2 inicial   835.335 -> final   95.2228  Reff 1.8905
+    seed 122: chi2 inicial   261.210 -> final   95.2233  Reff 1.8898
+    seed 123: chi2 inicial   183.120 -> final   95.2228  Reff 1.8905
+    vuelven a z8: 0/24   llegan al optimo global: 24/24   otros: 0/24
+
+[5] chi2 a lo largo del segmento z8 -> z* (t = 0 es z8):
+    0.000:105.4  0.025:104.9  0.050:104.4  0.075:103.9  0.100:103.4  0.125:102.9  0.150:102.5  0.175:102.1  0.200:101.7  0.225:101.3  0.250:100.9  0.275:100.6  0.300:100.2  0.325:99.9  0.350:99.6  0.375:99.3  0.400:99.0  0.425:98.7  0.450:98.4  0.475:98.2  0.500:97.9  0.525:97.7  0.550:97.4  0.575:97.2  0.600:97.0  0.625:96.8  0.650:96.6  0.675:96.4  0.700:96.3  0.725:96.1  0.750:96.0  0.775:95.8  0.800:95.7  0.825:95.6  0.850:95.5  0.875:95.4  0.900:95.3  0.925:95.3  0.950:95.3  0.975:95.2  1.000:95.2
+    maximo en el segmento 105.44 en t = 0.000; barrera sobre z8: +0.00
+
+total 2247 s
+
+[exited with code 0]

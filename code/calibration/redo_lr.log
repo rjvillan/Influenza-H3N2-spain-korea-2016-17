@@ -1,0 +1,5 @@
+ESP  : chi2 =    66.2  eps = 21.000  gam = 21.000  T_g = 0.67 d  Reff_ESP = 1.066
+ROK  : chi2 =    54.0  eps = 1.750  gam = 21.000  T_g = 4.33 d  Reff_ROK = 2.008
+JOINT: chi2 =   164.5  eps = 1.750  gam = 5.351  T_g = 5.31 d  Reff_ESP = 1.616  Reff_ROK = 2.313
+LR = 44.4  frente a 5,99 nominal y 10.0 inflado (phi conjunto 1.67)
+-> biologia comun RECHAZADA con el umbral inflado

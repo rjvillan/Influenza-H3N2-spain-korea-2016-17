@@ -1,0 +1,54 @@
+Calculation 3, part 2: protocols applied to data and to the fitted model curve
+
+--- A. JC's protocol (weights y^2/sigma^2; quasi-Poisson for the insurance counts), data | model curve
+  window 5 % to week before peak:
+    ESP: ISO 47/2016-2/2017, n=8: data r=0.373 [0.274; 0.473] | model curve r=0.393 | SLIR r=0.70
+    ROK: 2 points, no fit
+    NHIS: ISO 48/2016-50/2016, n=3: data r=0.960 [-0.405; 2.326] | model curve r=0.961 | SLIR r=1.33
+  window 2 % to week before peak:
+    ESP: ISO 46/2016-2/2017, n=9: data r=0.379 [0.294; 0.463] | model curve r=0.397 | SLIR r=0.70
+    ROK: ISO 48/2016-50/2016, n=3: data r=1.372 [-2.044; 4.787] | model curve r=1.114 | SLIR r=1.31
+    NHIS: ISO 47/2016-50/2016, n=4: data r=1.020 [0.631; 1.409] | model curve r=0.977 | SLIR r=1.33
+  window 10 % to week before peak:
+    ESP: ISO 49/2016-2/2017, n=6: data r=0.345 [0.185; 0.504] | model curve r=0.364 | SLIR r=0.70
+    ROK: 2 points, no fit
+    NHIS: 2 points, no fit
+  window 5 % to peak week:
+    ESP: ISO 47/2016-3/2017, n=9: data r=0.305 [0.202; 0.409] | model curve r=0.300 | SLIR r=0.70
+    ROK: ISO 49/2016-51/2016, n=3: data r=0.780 [-1.651; 3.211] | model curve r=0.776 | SLIR r=1.31
+    NHIS: ISO 48/2016-51/2016, n=4: data r=0.682 [0.129; 1.234] | model curve r=0.667 | SLIR r=1.33
+
+--- B. Exponential stretch: unweighted least squares on log y, weeks between lo and hi of the peak, before the peak
+  stretch 5-50 % of peak:
+    ESP: ISO 47/2016-51/2016, n=5: data r=0.434 [0.311; 0.557], doubling 11.2 d | model curve r=0.643 | SLIR 0.70
+    ROK: 1 points (ISO 49/2016-49/2016), no fit
+    NHIS: 2 points (ISO 48/2016-49/2016), no fit
+  stretch 2-50 % of peak:
+    ESP: ISO 46/2016-51/2016, n=6: data r=0.426 [0.354; 0.497], doubling 11.4 d | model curve r=0.653 | SLIR 0.70
+    ROK: 2 points (ISO 48/2016-49/2016), no fit
+    NHIS: ISO 47/2016-49/2016, n=3 (fewer than 4 points): data r=1.283 [0.777; 1.789], doubling 3.8 d | model curve r=1.052 | SLIR 1.33
+    ratio NHIS/ESP of r, no model: 3.01 [2.64; 3.44]  (SLIR 1.90)
+  stretch 10-50 % of peak:
+    ESP: ISO 49/2016-51/2016, n=3 (fewer than 4 points): data r=0.524 [0.493; 0.555], doubling 9.3 d | model curve r=0.608 | SLIR 0.70
+    ROK: 1 points (ISO 49/2016-49/2016), no fit
+    NHIS: 1 points (ISO 49/2016-49/2016), no fit
+  stretch 5-70 % of peak:
+    ESP: ISO 47/2016-51/2016, n=5: data r=0.434 [0.311; 0.557], doubling 11.2 d | model curve r=0.643 | SLIR 0.70
+    ROK: 2 points (ISO 49/2016-50/2016), no fit
+    NHIS: ISO 48/2016-50/2016, n=3 (fewer than 4 points): data r=1.026 [-0.355; 2.406], doubling 4.7 d | model curve r=0.997 | SLIR 1.33
+    ratio NHIS/ESP of r, no model: 2.37 [1.80; 3.10]  (SLIR 1.90)
+
+--- C. Weekly log-increments ln(y_k/y_{k-1}), data | model curve, from 2 % of the peak to the peak
+  ESP: 46/16 +0.80|+0.68; 47/16 +0.51|+0.68; 48/16 +0.20|+0.68; 49/16 +0.44|+0.67; 50/16 +0.52|+0.64; 51/16 +0.53|+0.58; 52/16 +0.60|+0.48; 1/17 +0.20|+0.33; 2/17 +0.10|+0.12; 3/17 +0.04|-0.10
+  ROK: 48/16 +1.83|+1.20; 49/16 +2.14|+1.21; 50/16 +1.18|+1.04; 51/16 +0.55|+0.60
+  NHIS: 47/16 +0.79|+0.65; 48/16 +1.35|+1.00; 49/16 +1.21|+1.10; 50/16 +0.84|+0.89; 51/16 +0.38|+0.34
+
+--- D. Spain, exponential stretch with JC's weights (y^2/sigma^2) instead of unweighted, data | model curve
+  5-50 %: ISO 47/2016-51/2016, n=5: data r=0.458 [0.349; 0.567] (weighted residual variance 0.9) | model curve r=0.620
+  2-50 %: ISO 46/2016-51/2016, n=6: data r=0.450 [0.368; 0.531] (weighted residual variance 0.7) | model curve r=0.624
+  10-50 %: ISO 49/2016-51/2016, n=3: data r=0.525 [-0.345; 1.396] (weighted residual variance 0.0) | model curve r=0.598
+  5-70 %: ISO 47/2016-51/2016, n=5: data r=0.458 [0.349; 0.567] (weighted residual variance 0.9) | model curve r=0.620
+  leave-one-week-out of the 5-50 % stretch (unweighted): without 47/16: 0.499, without 48/16: 0.419, without 49/16: 0.434, without 50/16: 0.435, without 51/16: 0.392
+  Reff at Tg = 4 d implied by r = 0.434: 1.263
+  Reff at Tg = 4 d implied by r = 0.524: 1.322
+  Reff at Tg = 4 d implied by r = 0.7: 1.440

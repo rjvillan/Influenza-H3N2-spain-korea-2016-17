@@ -1,0 +1,50 @@
+[ Info: Summary of the model:
+[ Info: State variables: S, L, I
+[ Info: Parameters: N, a, beta, eps, gam, p
+[ Info: Inputs: 
+[ Info: Outputs: y
+[ Info: Assessing local identifiability
+[ Info: Assessing global identifiability
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 4.468199691 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 1.017868364 seconds
+[ Info: Dimensions of the Wronskians [63]
+[ Info: Ranks of the Wronskians computed in 0.014486746 seconds
+[ Info: Global identifiability assessed in 11.192794445 seconds
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 0.039044863 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.006468831 seconds
+[ Info: Dimensions of the Wronskians [63]
+[ Info: Ranks of the Wronskians computed in 0.000119671 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:02[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 3.146123284
+[ Info: Selecting generators in 0.007858075
+[ Info: Inclusion checked with probability 0.995 in 0.039613586 seconds
+[ Info: The search for identifiable functions concluded in 18.912507661 seconds
+[ Info: Computing IO-equations
+[ Info: Computed IO-equations in 0.009284419 seconds
+[ Info: Computing Wronskians
+[ Info: Computed Wronskians in 0.007506123 seconds
+[ Info: Dimensions of the Wronskians [63]
+[ Info: Ranks of the Wronskians computed in 0.00013015 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+[ Info: Search for polynomial generators concluded in 0.013126182
+[ Info: Selecting generators in 0.003779132
+[ Info: Inclusion checked with probability 0.995 in 0.010533094 seconds
+[ Info: Simplifying generating set. Simplification level: standard
+⌜ # Computing specializations..     Time: 0:00:03[K✓ # Computing specializations..     Time: 0:00:03[K
+[ Info: Search for polynomial generators concluded in 0.516947081
+[ Info: Selecting generators in 0.005654118
+[ Info: Inclusion checked with probability 0.995 in 3.697849962 seconds
+[ Info: The search for identifiable functions concluded in 9.356671068 seconds
+== modelo completo de 8 (con N conocida) ==
+OrderedCollections.OrderedDict{Any, Symbol}(S(t) => :nonidentifiable, L(t) => :nonidentifiable, I(t) => :nonidentifiable, N => :nonidentifiable, a => :globally, beta => :nonidentifiable, eps => :globally, gam => :globally, p => :nonidentifiable)
+
+== combinaciones identificables (solo parametros) ==
+AbstractAlgebra.Generic.FracFieldElem{Nemo.QQMPolyRingElem}[gam, eps, a, (N*p)//beta]
+
+== combinaciones identificables (parametros + estados iniciales) ==
+AbstractAlgebra.Generic.FracFieldElem{Nemo.QQMPolyRingElem}[gam, eps, a, (N*p)//beta, I(t)*p, L(t)*p, S(t)*p]

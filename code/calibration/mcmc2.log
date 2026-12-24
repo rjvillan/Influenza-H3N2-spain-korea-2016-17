@@ -1,0 +1,20 @@
+4 cadenas (128 walkers x 3000 pasos) en 786 s
+
+ESP variante A: aceptacion 0.43, R-hat(Reff) 1.015, 51,200 muestras, caminantes excluidos 0
+   Reff(0): mediana 1.4447  IC95 [1.4196, 1.4717]
+   a: mediana 0.245  IC95 [0.012, 0.761]
+ESP variante B: aceptacion 0.35, R-hat(Reff) 0.999, 51,200 muestras, caminantes excluidos 0
+   Reff(0): mediana 1.3732  IC95 [1.2685, 1.5038]
+   T_g posterior: mediana 3.42 d  IC95 [2.54, 4.44] (prior U[2.5, 4.5])
+   a: mediana 0.240  IC95 [0.012, 0.772]
+ROK variante A: aceptacion 0.33, R-hat(Reff) 0.998, 51,200 muestras, caminantes excluidos 0
+   Reff(0): mediana 1.8884  IC95 [1.7979, 1.9933]
+   a: mediana 0.087  IC95 [0.009, 0.200]
+ROK variante B: aceptacion 0.28, R-hat(Reff) 1.041, 51,200 muestras, caminantes excluidos 0
+   Reff(0): mediana 1.8745  IC95 [1.5514, 2.0785]
+   T_g posterior: mediana 3.97 d  IC95 [2.69, 4.48] (prior U[2.5, 4.5])
+   a: mediana 0.090  IC95 [0.009, 0.201]
+
+cociente Reff ROK/ESP, variante A: mediana 1.307  IC95 [1.241, 1.382]
+
+cociente Reff ROK/ESP, variante B: mediana 1.352  IC95 [1.099, 1.576]

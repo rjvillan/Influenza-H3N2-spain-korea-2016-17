@@ -1,0 +1,32 @@
+Model-free growth rate on the rise (log-linear fits)
+
+=== Window main: start at 5 % of peak, end the week before the peak
+  ESP: ISO 47/2016 to 2/2017, n = 8: r = 0.373 [0.274; 0.473] per week, doubling 13.0 d; SLIR r = 0.70, difference -47 %; weighted residual variance 9.07
+  ROK: only 2 points (ISO 49/2016 to 50/2016); no fit
+  NHIS: ISO 48/2016 to 50/2016, n = 3  (fewer than 4 points): r = 0.960 [-0.405; 2.326] per week, doubling 5.1 d; SLIR r = 1.33, difference -28 %; dispersion 2302.9
+  ratio NHIS/ESP of r (no model): 2.57 [1.90; 3.50]
+
+=== Window start at 2 %
+  ESP: ISO 46/2016 to 2/2017, n = 9: r = 0.379 [0.294; 0.463] per week, doubling 12.8 d; SLIR r = 0.70, difference -46 %; weighted residual variance 7.96
+  ROK: ISO 48/2016 to 50/2016, n = 3  (fewer than 4 points): r = 1.372 [-2.044; 4.787] per week, doubling 3.5 d; SLIR r = 1.31, difference +5 %; weighted residual variance 5.17
+  NHIS: ISO 47/2016 to 50/2016, n = 4: r = 1.020 [0.631; 1.409] per week, doubling 4.8 d; SLIR r = 1.33, difference -23 %; dispersion 2291.5
+  ratio ROK/ESP of r (sentinel series, no model): 3.62 [2.37; 5.55]  (SLIR: 1.87)
+  ratio NHIS/ESP of r (no model): 2.69 [2.09; 3.47]
+
+=== Window start at 10 %
+  ESP: ISO 49/2016 to 2/2017, n = 6: r = 0.345 [0.185; 0.504] per week, doubling 14.1 d; SLIR r = 0.70, difference -51 %; weighted residual variance 11.42
+  ROK: only 2 points (ISO 49/2016 to 50/2016); no fit
+  NHIS: only 2 points (ISO 49/2016 to 50/2016); no fit
+
+=== Window start at 5 %, end at the peak week
+  ESP: ISO 47/2016 to 3/2017, n = 9: r = 0.305 [0.202; 0.409] per week, doubling 15.9 d; SLIR r = 0.70, difference -56 %; weighted residual variance 17.15
+  ROK: ISO 49/2016 to 51/2016, n = 3  (fewer than 4 points): r = 0.780 [-1.651; 3.211] per week, doubling 6.2 d; SLIR r = 1.31, difference -41 %; weighted residual variance 8.98
+  NHIS: ISO 48/2016 to 51/2016, n = 4: r = 0.682 [0.129; 1.234] per week, doubling 7.1 d; SLIR r = 1.33, difference -49 %; dispersion 12681.6
+  ratio ROK/ESP of r (sentinel series, no model): 2.56 [1.46; 4.46]  (SLIR: 1.87)
+  ratio NHIS/ESP of r (no model): 2.23 [1.40; 3.55]
+
+ESP around the peak (ISO 3/2017, peak 141.1): 47/16:7.2%, 48/16:8.8%, 49/16:13.6%, 50/16:22.9%, 51/16:38.9%, 52/16:70.9%, 1/17:86.2%, 2/17:95.7%, 3/17:100.0%, 4/17:87.0%
+
+ROK around the peak (ISO 51/2016, peak 47.22): 43/16:0.1%, 44/16:0.0%, 45/16:0.0%, 46/16:0.0%, 47/16:0.3%, 48/16:2.1%, 49/16:17.9%, 50/16:57.9%, 51/16:100.0%, 52/16:62.9%
+
+NHIS around the peak (ISO 51/2016, peak 4.279e+05): 43/16:0.3%, 44/16:0.4%, 45/16:0.5%, 46/16:1.0%, 47/16:2.3%, 48/16:8.8%, 49/16:29.5%, 50/16:68.2%, 51/16:100.0%, 52/16:65.6%

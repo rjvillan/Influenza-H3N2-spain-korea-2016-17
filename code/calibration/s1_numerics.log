@@ -1,0 +1,29 @@
+S1 -- numerical verifications at the reference optima (T_g = 4 d)
+
+[ESP] theta = Reff 1.4400, eps = gam = 3.50/week, ell 1.18e-09, iota 6.82e-06, a 0.0398, Pi 1631.0
+  1. RK4 vs LSODA (rtol 1e-13, atol 1e-16), 1 s:
+         6 steps/week: max rel. error 3.70e-06
+        12 steps/week: max rel. error 2.47e-07   ratio to previous 15.0  (order 3.91)
+        24 steps/week: max rel. error 1.59e-08   ratio to previous 15.5  (order 3.96)
+        48 steps/week: max rel. error 1.01e-09   ratio to previous 15.8  (order 3.98)
+        96 steps/week: max rel. error 6.53e-11   ratio to previous 15.4  (order 3.95)
+  3. final size: c(T=33 w) = 54.147 %, c(inf) = 54.147 %;  1 - c(inf) - exp(-Reff c(inf)) = -4.51e-06
+  2a. |lambda|max along the optimal trajectory 7.70/week  ->  |h lambda| = 0.160
+  4. reduced (7) vs full (8, s0 = 0.3, N = 46,528,966): max |diff| / max y = 1.47e-14
+  5. cost: one evaluation 205.3 ms; batched (2000) 355 us each
+
+[ROK] theta = Reff 1.8905, eps = gam = 3.50/week, ell 2.51e-12, iota 9.74e-11, a 0.0842, Pi 178.3
+  1. RK4 vs LSODA (rtol 1e-13, atol 1e-16), 2 s:
+         6 steps/week: max rel. error 1.06e-04
+        12 steps/week: max rel. error 7.61e-06   ratio to previous 13.9  (order 3.80)
+        24 steps/week: max rel. error 7.58e-07   ratio to previous 10.0  (order 3.33)
+        48 steps/week: max rel. error 3.06e-07   ratio to previous 2.5  (order 1.31)
+        96 steps/week: max rel. error 2.77e-07   ratio to previous 1.1  (order 0.14)
+  3. final size: c(T=53 w) = 76.419 %, c(inf) = 76.419 %;  1 - c(inf) - exp(-Reff c(inf)) = -3.70e-11
+  2a. |lambda|max along the optimal trajectory 8.31/week  ->  |h lambda| = 0.173
+  4. reduced (7) vs full (8, s0 = 0.3, N = 51,269,554): max |diff| / max y = 1.25e-14
+  5. cost: one evaluation 326.4 ms; batched (2000) 563 us each
+
+2b. |lambda|max over the union of boxes (Reff <= 5, eps, gam <= 21/week, u, w <= 1): 129.31/week at (Reff, eps, gam, u, w) = (5.0, 21.0, 21.0, 1.0, 1.0)
+    h = 1/48 week  ->  |h lambda| = 2.694  vs RK4 limit 2.785 on the real axis (margin x1.0)
+    over the production band alone (T_g 2.0-4.5 d, Reff <= 5): 43.10/week  ->  |h lambda| = 0.898

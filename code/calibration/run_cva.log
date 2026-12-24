@@ -1,0 +1,39 @@
+
+calibrate.py -- CVA, parametrizacion reducida, sin restricciones
+----------------------------------------------------------------------
+  barrido: 200,000 evaluaciones en 12.3 s (61 us cada una)
+           mejor del barrido 7.5379, mediana 176.8
+  refinando 64 arranques independientes (separados > 0,05 en coordenada normalizada)...
+  refinado en 127.6 s
+
+  CONVERGENCIA
+     mejor error                     6.513345
+     arranques dentro del 0,01 %     33 de 64
+     arranques dentro del 1 %        64 de 64
+     peor arranque                   6.516775
+
+  OPTIMO  (RMSE = 6.513345 casos por 100.000)
+      Reff0 =      1.29867   [1.29867, 1.29871] entre los arranques equivalentes
+        eps =      3.08778   [3.08722, 3.08778] entre los arranques equivalentes
+        gam =            7   [6.99995, 7] entre los arranques equivalentes  <- EN LA COTA SUPERIOR
+        ell =        1e-09   [1e-09, 1.59481e-06] entre los arranques equivalentes  <- en la cota inferior
+       iota =  4.38872e-06   [3.05629e-06, 4.38872e-06] entre los arranques equivalentes
+          a =      4.68084   [4.6808, 4.68084] entre los arranques equivalentes
+         Pi =      2468.07   [2467.83, 2468.07] entre los arranques equivalentes
+
+  CANTIDADES IDENTIFICABLES
+     R_eff(0)                        1.2987
+     tasa de ataque sobre susceptibles 42.16 %
+     T_g                             3.267 dias
+     r                               0.6038 semana^-1 (T2 = 8.04 dias)
+
+  CONTRASTE DE LAS DOS PREDICCIONES HECHAS ANTES DE CALIBRAR
+     R_eff(0) en [1,10; 1,49]           1.2987   SE CUMPLE
+     ataque sobre susceptibles 20-35 %  42.16 %   NO SE CUMPLE
+
+  SOLO CON UNA MAGNITUD POBLACIONAL SUPUESTA (Nicholson 10-20 %)
+     magnitud 10 %  ->  s0 = 0.2372   inmunes al inicio = 76.3 %   R0 = 5.476
+     magnitud 20 %  ->  s0 = 0.4743   inmunes al inicio = 52.6 %   R0 = 2.738
+
+  optimo guardado en optimum_cva.npy
+

@@ -1,0 +1,13 @@
+[ESP] max rel. diff:  RK4(48) vs RK4(384) 1.00e-09   RK4(48) vs DOP853 1.01e-09   RK4(384) vs DOP853 2.54e-13   LSODA vs DOP853 2.15e-12
+[ROK] max rel. diff:  RK4(48) vs RK4(384) 3.09e-08   RK4(48) vs DOP853 3.09e-08   RK4(384) vs DOP853 5.74e-11   LSODA vs DOP853 2.75e-07
+
+Order of convergence against DOP853 (rtol 1e-13):
+  [ESP] 6: 3.70e-06   12: 2.47e-07 (x15.0, order 3.91)   24: 1.59e-08 (x15.6, order 3.96)   48: 1.01e-09 (x15.8, order 3.98)   96: 6.32e-11 (x15.9, order 3.99)   192: 3.97e-12 (x15.9, order 4.00)
+  [ROK] 6: 1.05e-04   12: 7.33e-06 (x14.4, order 3.85)   24: 4.83e-07 (x15.2, order 3.93)   48: 3.09e-08 (x15.6, order 3.97)   96: 1.89e-09 (x16.3, order 4.03)   192: 5.81e-11 (x32.6, order 5.03)
+
+Most extreme point ever fitted: the likelihood-ratio corner, eps = gam = 21/week (latency and contagious period of 8 h), Reff 1.066, Spanish seed and scale:
+  12 steps/week: max rel. error 3.96e+01
+  24 steps/week: max rel. error 7.46e-08
+  48 steps/week: max rel. error 1.68e-09
+  96 steps/week: max rel. error 6.77e-11
+  |lambda|max along that trajectory 42.68/week -> |h lambda| = 0.889; max w along it 0.001

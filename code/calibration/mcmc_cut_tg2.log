@@ -1,0 +1,39 @@
+Cut posterior, second run: T_g fixed at [2.125, 2.375, 2.625, 2.875, 3.125, 3.375, 3.625, 3.875, 4.125, 4.375] d, chains started at the optimum of each T_g; 20 runs of 128 walkers x 3000 steps in 3390 s wall; walkers excluded if acceptance <= 1 % or median log-posterior < max - 50
+
+ESP T_g = 2.125 d: optimum chi2 70.57 (Reff 1.2207); Reff median 1.2227 [1.2105; 1.2356]  acceptance 0.42  R-hat 1.007  samples 51,200  excluded: frozen 0, far 0  log-post max -12.9 (optimum -12.9, start -13.6)  (1528 s)
+ESP T_g = 2.375 d: optimum chi2 71.34 (Reff 1.2486); Reff median 1.2507 [1.2370; 1.2659]  acceptance 0.43  R-hat 1.001  samples 51,200  excluded: frozen 0, far 0  log-post max -13.1 (optimum -13.1, start -13.5)  (1927 s)
+ESP T_g = 2.625 d: optimum chi2 72.11 (Reff 1.2769); Reff median 1.2796 [1.2642; 1.2964]  acceptance 0.43  R-hat 0.998  samples 51,200  excluded: frozen 0, far 0  log-post max -13.2 (optimum -13.2, start -13.4)  (1619 s)
+ESP T_g = 2.875 d: optimum chi2 72.88 (Reff 1.3056); Reff median 1.3085 [1.2914; 1.3273]  acceptance 0.42  R-hat 0.996  samples 51,200  excluded: frozen 0, far 0  log-post max -13.3 (optimum -13.3, start -13.5)  (1740 s)
+ESP T_g = 3.125 d: optimum chi2 73.66 (Reff 1.3348); Reff median 1.3381 [1.3192; 1.3589]  acceptance 0.44  R-hat 1.029  samples 51,200  excluded: frozen 0, far 0  log-post max -13.5 (optimum -13.5, start -13.6)  (1807 s)
+ESP T_g = 3.375 d: optimum chi2 74.44 (Reff 1.3643); Reff median 1.3678 [1.3474; 1.3904]  acceptance 0.42  R-hat 0.999  samples 51,200  excluded: frozen 0, far 0  log-post max -13.6 (optimum -13.6, start -14.1)  (1639 s)
+ESP T_g = 3.625 d: optimum chi2 75.22 (Reff 1.3943); Reff median 1.3980 [1.3752; 1.4228]  acceptance 0.43  R-hat 0.986  samples 51,200  excluded: frozen 0, far 0  log-post max -13.8 (optimum -13.8, start -13.9)  (1694 s)
+ESP T_g = 3.875 d: optimum chi2 76.01 (Reff 1.4247); Reff median 1.4290 [1.4046; 1.4557]  acceptance 0.41  R-hat 0.993  samples 51,200  excluded: frozen 0, far 0  log-post max -13.9 (optimum -13.9, start -14.0)  (1839 s)
+ESP T_g = 4.125 d: optimum chi2 76.79 (Reff 1.4555); Reff median 1.4602 [1.4334; 1.4890]  acceptance 0.41  R-hat 0.987  samples 51,200  excluded: frozen 0, far 0  log-post max -14.1 (optimum -14.1, start -14.3)  (1948 s)
+ESP T_g = 4.375 d: optimum chi2 77.58 (Reff 1.4867); Reff median 1.4914 [1.4636; 1.5220]  acceptance 0.43  R-hat 0.996  samples 51,200  excluded: frozen 0, far 0  log-post max -14.2 (optimum -14.2, start -14.5)  (1747 s)
+ROK T_g = 2.125 d: optimum chi2 103.01 (Reff 1.4290); Reff median 1.4275 [1.3903; 1.4690]  acceptance 0.34  R-hat 1.001  samples 51,200  excluded: frozen 0, far 0  log-post max -26.0 (optimum -26.0, start -26.2)  (2386 s)
+ROK T_g = 2.375 d: optimum chi2 101.90 (Reff 1.4860); Reff median 1.4842 [1.4419; 1.5309]  acceptance 0.33  R-hat 1.002  samples 51,200  excluded: frozen 0, far 0  log-post max -25.7 (optimum -25.7, start -25.8)  (2872 s)
+ROK T_g = 2.625 d: optimum chi2 100.82 (Reff 1.5444); Reff median 1.5432 [1.4954; 1.5969]  acceptance 0.33  R-hat 1.022  samples 51,200  excluded: frozen 0, far 0  log-post max -25.5 (optimum -25.5, start -25.5)  (3390 s)
+ROK T_g = 2.875 d: optimum chi2 99.76 (Reff 1.6042); Reff median 1.6034 [1.5497; 1.6634]  acceptance 0.34  R-hat 0.997  samples 51,200  excluded: frozen 0, far 0  log-post max -25.2 (optimum -25.2, start -25.8)  (2407 s)
+ROK T_g = 3.125 d: optimum chi2 98.71 (Reff 1.6653); Reff median 1.6640 [1.6039; 1.7296]  acceptance 0.33  R-hat 0.985  samples 51,200  excluded: frozen 0, far 0  log-post max -24.9 (optimum -24.9, start -25.1)  (2387 s)
+ROK T_g = 3.375 d: optimum chi2 97.69 (Reff 1.7279); Reff median 1.7255 [1.6599; 1.7994]  acceptance 0.35  R-hat 0.993  samples 51,200  excluded: frozen 0, far 0  log-post max -24.7 (optimum -24.7, start -24.9)  (2380 s)
+ROK T_g = 3.625 d: optimum chi2 96.69 (Reff 1.7919); Reff median 1.7889 [1.7181; 1.8693]  acceptance 0.32  R-hat 1.037  samples 51,200  excluded: frozen 0, far 0  log-post max -24.4 (optimum -24.4, start -24.6)  (2382 s)
+ROK T_g = 3.875 d: optimum chi2 95.71 (Reff 1.8573); Reff median 1.8534 [1.7758; 1.9435]  acceptance 0.33  R-hat 1.007  samples 51,200  excluded: frozen 0, far 0  log-post max -24.2 (optimum -24.2, start -24.2)  (2806 s)
+ROK T_g = 4.125 d: optimum chi2 94.74 (Reff 1.9241); Reff median 1.9212 [1.8366; 2.0177]  acceptance 0.33  R-hat 0.984  samples 51,200  excluded: frozen 0, far 0  log-post max -23.9 (optimum -23.9, start -24.0)  (2372 s)
+ROK T_g = 4.375 d: optimum chi2 93.80 (Reff 1.9924); Reff median 1.9889 [1.8957; 2.0954]  acceptance 0.35  R-hat 0.996  samples 51,200  excluded: frozen 0, far 0  log-post max -23.7 (optimum -23.7, start -24.0)  (2384 s)
+
+ESP pooled (10 x 51,200 samples): Reff median 1.3529 [1.2184; 1.5017]  (variant B, data reweighting T_g: 1.335 [1.214; 1.499])
+
+ROK pooled (10 x 51,200 samples): Reff median 1.6937 [1.4142; 2.0269]  (variant B, data reweighting T_g: 1.894 [1.513; 2.070])
+ratio ROK/ESP at T_g = 2.125: median 1.1676 [1.1348; 1.2034]
+ratio ROK/ESP at T_g = 2.375: median 1.1867 [1.1502; 1.2264]
+ratio ROK/ESP at T_g = 2.625: median 1.2058 [1.1658; 1.2505]
+ratio ROK/ESP at T_g = 2.875: median 1.2251 [1.1811; 1.2737]
+ratio ROK/ESP at T_g = 3.125: median 1.2434 [1.1947; 1.2958]
+ratio ROK/ESP at T_g = 3.375: median 1.2616 [1.2096; 1.3190]
+ratio ROK/ESP at T_g = 3.625: median 1.2796 [1.2240; 1.3411]
+ratio ROK/ESP at T_g = 3.875: median 1.2968 [1.2378; 1.3641]
+ratio ROK/ESP at T_g = 4.125: median 1.3157 [1.2530; 1.3863]
+ratio ROK/ESP at T_g = 4.375: median 1.3334 [1.2663; 1.4094]
+
+ratio ROK/ESP pooled over the band (shared T_g, cut): median 1.2499 [1.1535; 1.3701]  min 1.099  share <= 1: 0.0e+00  (joint variant B: 1.298 [1.185; 1.393]; fixed T_g = 4 d: 1.31 [1.25; 1.37])
+as percentages: 25 % higher [15; 37]

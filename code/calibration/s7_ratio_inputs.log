@@ -1,0 +1,47 @@
+S7 check: ratio from its random inputs, cut samples (10 x 51,200 per country)
+
+r per T_g (mean, sd):
+  2.125 d  ESP r 0.6969 sd 0.0191   ROK r 1.2847 sd 0.0554
+  2.375 d  ESP r 0.6980 sd 0.0194   ROK r 1.2880 sd 0.0549
+  2.625 d  ESP r 0.6999 sd 0.0193   ROK r 1.2930 sd 0.0556
+  2.875 d  ESP r 0.7012 sd 0.0195   ROK r 1.2975 sd 0.0550
+  3.125 d  ESP r 0.7027 sd 0.0196   ROK r 1.3000 sd 0.0559
+  3.375 d  ESP r 0.7036 sd 0.0193   ROK r 1.3024 sd 0.0564
+  3.625 d  ESP r 0.7048 sd 0.0197   ROK r 1.3052 sd 0.0557
+  3.875 d  ESP r 0.7064 sd 0.0196   ROK r 1.3073 sd 0.0566
+  4.125 d  ESP r 0.7076 sd 0.0199   ROK r 1.3122 sd 0.0564
+  4.375 d  ESP r 0.7083 sd 0.0196   ROK r 1.3147 sd 0.0575
+  ESP: r centre across the band 0.6969 to 0.7083 (1.6 % of the mean)
+  ROK: r centre across the band 1.2847 to 1.3147 (2.3 % of the mean)
+
+Direction at 4 d: r ESP 0.7073 sd 0.0200; ROK 1.3108 sd 0.0557; difference 0.6036 = 10.2 combined sd; 8.3 after block widening (x1.42, x1.20); P(r_ROK > r_ESP) = 1.000000
+  at 2.125 d: difference 0.5878 = 10.0 combined sd
+  at 4.375 d: difference 0.6064 = 10.0 combined sd
+
+Ratio at each T_g (paired samples): 2.125: 1.168 [1.135; 1.203]; 2.375: 1.187 [1.150; 1.226]; 2.625: 1.206 [1.166; 1.251]; 2.875: 1.225 [1.181; 1.274]; 3.125: 1.244 [1.195; 1.296]; 3.375: 1.262 [1.210; 1.319]; 3.625: 1.280 [1.224; 1.341]; 3.875: 1.297 [1.238; 1.364]; 4.125: 1.316 [1.253; 1.387]; 4.375: 1.333 [1.266; 1.409]
+
+Ratio for distributions of T_g (weights on the ten tenths of the band):
+  Uniform on the band 2.0-4.5 (reference): 1.250 [1.154; 1.370]   weights [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1]
+  Triangular on the band, mode 3.25: 1.251 [1.168; 1.349]   weights [0.02, 0.06, 0.1, 0.14, 0.18, 0.18, 0.14, 0.1, 0.06, 0.02]
+  Uniform on the lower half 2.0-3.25: 1.204 [1.147; 1.277]   weights [0.2, 0.2, 0.2, 0.2, 0.2, 0.0, 0.0, 0.0, 0.0, 0.0]
+  Uniform on the upper half 3.25-4.5: 1.296 [1.225; 1.384]   weights [0.0, 0.0, 0.0, 0.0, 0.0, 0.2, 0.2, 0.2, 0.2, 0.2]
+  Cowling: normal 3.6 (2.9-4.3), truncated to band: 1.276 [1.206; 1.360]   weights [0.0, 0.001, 0.008, 0.038, 0.118, 0.228, 0.275, 0.207, 0.098, 0.029]
+  Vink: normal 2.2 (2.1-2.4), truncated to band: 1.172 [1.137; 1.214]   weights [0.742, 0.258, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+  Uniform, r widened by blocks (x1.42 ESP, x1.20 ROK): 1.249 [1.149; 1.381]
+  Uniform, r widened by blocks (x1.51 ESP, x1.20 ROK; largest factors): 1.248 [1.148; 1.382]
+  Fixed at 2.0 d, proxy (r samples of 2.125 d through the closed form): 1.158 [1.127; 1.192]
+  Fixed at 4.5 d, proxy (r samples of 4.375 d through the closed form): 1.342 [1.272; 1.420]
+
+JC eq. (S7-dens), Gaussian r interpolated in t, uniform band: 1.250 [1.153; 1.370]   (pooled calibrations: 1.250 [1.154; 1.370])
+  at 2.125: Gaussian 1.1679 vs samples 1.1675 (diff 0.0003); 97.5 % 1.2026 vs 1.2034
+  at 2.375: Gaussian 1.1870 vs samples 1.1866 (diff 0.0004); 97.5 % 1.2255 vs 1.2265
+  at 2.625: Gaussian 1.2061 vs samples 1.2058 (diff 0.0003); 97.5 % 1.2492 vs 1.2508
+  at 2.875: Gaussian 1.2255 vs samples 1.2252 (diff 0.0003); 97.5 % 1.2721 vs 1.2736
+  at 3.125: Gaussian 1.2438 vs samples 1.2435 (diff 0.0003); 97.5 % 1.2950 vs 1.2959
+  at 3.375: Gaussian 1.2620 vs samples 1.2616 (diff 0.0004); 97.5 % 1.3175 vs 1.3191
+  at 3.625: Gaussian 1.2803 vs samples 1.2795 (diff 0.0007); 97.5 % 1.3394 vs 1.3414
+  at 3.875: Gaussian 1.2976 vs samples 1.2967 (diff 0.0008); 97.5 % 1.3618 vs 1.3639
+  at 4.125: Gaussian 1.3165 vs samples 1.3158 (diff 0.0008); 97.5 % 1.3844 vs 1.3867
+  at 4.375: Gaussian 1.3343 vs samples 1.3334 (diff 0.0009); 97.5 % 1.4072 vs 1.4092
+  skewness of r ESP at 3.375 d: 0.162; of Reff: 0.174
+  skewness of r ROK at 3.375 d: 0.142; of Reff: 0.173
