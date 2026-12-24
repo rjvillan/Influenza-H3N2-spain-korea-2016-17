@@ -1,0 +1,39 @@
+Cut posterior: T_g fixed at 10 values [2.125, 2.375, 2.625, 2.875, 3.125, 3.375, 3.625, 3.875, 4.125, 4.375] d, pooled equally; 20 runs of 128 walkers x 3000 steps in 2195 s wall
+
+ESP T_g = 2.125 d: Reff median 1.2227 [1.2049; 1.2360]  acceptance 0.39  R-hat 0.999  samples 51,200  dead walkers 0  (1371 s)
+ESP T_g = 2.375 d: Reff median 1.2513 [1.2374; 1.2662]  acceptance 0.42  R-hat 0.985  samples 51,200  dead walkers 0  (1368 s)
+ESP T_g = 2.625 d: Reff median 1.2796 [1.2640; 1.2962]  acceptance 0.43  R-hat 0.992  samples 51,200  dead walkers 0  (1366 s)
+ESP T_g = 2.875 d: Reff median 1.3083 [1.2911; 1.3275]  acceptance 0.44  R-hat 0.992  samples 51,200  dead walkers 0  (1375 s)
+ESP T_g = 3.125 d: Reff median 1.3377 [1.3194; 1.3591]  acceptance 0.42  R-hat 0.994  samples 51,200  dead walkers 0  (1366 s)
+ESP T_g = 3.375 d: Reff median 1.3679 [1.3473; 1.3906]  acceptance 0.42  R-hat 0.985  samples 51,200  dead walkers 0  (1354 s)
+ESP T_g = 3.625 d: Reff median 1.3986 [1.3760; 1.4231]  acceptance 0.42  R-hat 0.987  samples 51,200  dead walkers 0  (1347 s)
+ESP T_g = 3.875 d: Reff median 1.4289 [1.4042; 1.4553]  acceptance 0.43  R-hat 1.002  samples 51,200  dead walkers 0  (1352 s)
+ESP T_g = 4.125 d: Reff median 1.4602 [1.4339; 1.4885]  acceptance 0.42  R-hat 1.005  samples 51,200  dead walkers 0  (1337 s)
+ESP T_g = 4.375 d: Reff median 1.4919 [1.4633; 1.5230]  acceptance 0.43  R-hat 0.992  samples 51,200  dead walkers 0  (1352 s)
+ROK T_g = 2.125 d: Reff median 1.4271 [0.8136; 1.4694]  acceptance 0.30  R-hat 0.994  samples 50,000  dead walkers 3  (2163 s)
+ROK T_g = 2.375 d: Reff median 1.4867 [1.4404; 2.1669]  acceptance 0.27  R-hat 1.041  samples 49,200  dead walkers 5  (2145 s)
+ROK T_g = 2.625 d: Reff median 1.5425 [1.4888; 1.5997]  acceptance 0.32  R-hat 0.994  samples 51,200  dead walkers 0  (2179 s)
+ROK T_g = 2.875 d: Reff median 1.6044 [1.5155; 2.0990]  acceptance 0.28  R-hat 1.003  samples 49,200  dead walkers 5  (2179 s)
+ROK T_g = 3.125 d: Reff median 1.6633 [1.5758; 1.7322]  acceptance 0.32  R-hat 1.002  samples 51,200  dead walkers 0  (2182 s)
+ROK T_g = 3.375 d: Reff median 1.7256 [1.6608; 1.7996]  acceptance 0.34  R-hat 0.989  samples 51,200  dead walkers 0  (2195 s)
+ROK T_g = 3.625 d: Reff median 1.7915 [1.7172; 1.8737]  acceptance 0.35  R-hat 0.986  samples 51,200  dead walkers 0  (2162 s)
+ROK T_g = 3.875 d: Reff median 1.8554 [1.7762; 1.9437]  acceptance 0.35  R-hat 0.991  samples 51,200  dead walkers 0  (2181 s)
+ROK T_g = 4.125 d: Reff median 1.9229 [1.8385; 2.0190]  acceptance 0.35  R-hat 1.003  samples 51,200  dead walkers 0  (2128 s)
+ROK T_g = 4.375 d: Reff median 1.9909 [1.8977; 2.0931]  acceptance 0.35  R-hat 0.994  samples 51,200  dead walkers 0  (2157 s)
+
+ESP pooled (10 x 51,200 samples): Reff median 1.3528 [1.2183; 1.5026]  (variant B, data reweighting T_g: 1.335 [1.214; 1.499])
+
+ROK pooled (10 x 49,200 samples): Reff median 1.7006 [1.4079; 2.0382]  (variant B, data reweighting T_g: 1.894 [1.513; 2.070])
+ratio ROK/ESP at T_g = 2.125: median 1.1674 [0.6694; 1.2192]
+ratio ROK/ESP at T_g = 2.375: median 1.1883 [1.1480; 1.7350]
+ratio ROK/ESP at T_g = 2.625: median 1.2053 [1.1596; 1.2531]
+ratio ROK/ESP at T_g = 2.875: median 1.2262 [1.1544; 1.6128]
+ratio ROK/ESP at T_g = 3.125: median 1.2432 [1.1715; 1.2975]
+ratio ROK/ESP at T_g = 3.375: median 1.2614 [1.2099; 1.3189]
+ratio ROK/ESP at T_g = 3.625: median 1.2810 [1.2232; 1.3432]
+ratio ROK/ESP at T_g = 3.875: median 1.2986 [1.2386; 1.3645]
+ratio ROK/ESP at T_g = 4.125: median 1.3168 [1.2536; 1.3872]
+ratio ROK/ESP at T_g = 4.375: median 1.3341 [1.2665; 1.4076]
+
+ratio ROK/ESP pooled over the band (shared T_g, cut): median 1.2524 [1.1485; 1.3853]  min 0.369  share <= 1: 1.03e-02  (joint variant B: 1.298 [1.185; 1.393]; fixed T_g = 4 d: 1.31 [1.25; 1.37])
+as percentages: 25 % higher [15; 39]
