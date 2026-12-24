@@ -1,0 +1,4 @@
+  gamma <=   7.0:  RMSE 6.5133   gamma =  7.000  1/gamma =  1.00 dias   eps =  3.088  1/eps =  2.27 dias   T_g =  3.27 dias  R_eff(0) = 1.2987
+  gamma <=  10.0:  RMSE 6.5132   gamma = 10.000  1/gamma =  0.70 dias   eps =  3.412  1/eps =  2.05 dias   T_g =  2.75 dias  R_eff(0) = 1.2481
+  gamma <=  14.0:  RMSE 6.5131   gamma = 14.000  1/gamma =  0.50 dias   eps =  3.733  1/eps =  1.88 dias   T_g =  2.38 dias  R_eff(0) = 1.2120
+  gamma <=  21.0:  RMSE 6.5130   gamma = 21.000  1/gamma =  0.33 dias   eps =  4.116  1/eps =  1.70 dias   T_g =  2.03 dias  R_eff(0) = 1.1798

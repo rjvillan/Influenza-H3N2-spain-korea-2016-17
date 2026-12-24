@@ -1,0 +1,15 @@
+
+claims_korea.py -- SLIR sobre los claims NHIS coreanos (variante B, T_g = 4 d)
+------------------------------------------------------------------------------------------------
+  serie: 52 semanas ISO desde 2016-W36; pico 836.0 por 1e5 en 2016-W51; base fuera de temporada ~1.39
+  32 ajustes en 184 s
+    24 sem                : chi2 =     230.7  phi =    12.1  Reff = 1.9024  r = 1.3275  a = 9.886  Pi = 3.419e+03
+    26 sem                : chi2 =     231.7  phi =    11.0  Reff = 1.9031  r = 1.3284  a = 10.151  Pi = 3.415e+03
+    28 sem                : chi2 =     234.4  phi =    10.2  Reff = 1.9043  r = 1.3298  a = 10.552  Pi = 3.409e+03
+    40 sem x fraccion A   : chi2 =      39.1  phi =     1.1  Reff = 2.1389  r = 1.6187  a = 0.439  Pi = 1.408e+03
+  perfil Reff (63 ajustes en 88 s), umbral 3.84 x phi = 42.4:
+    Reff = 1.9031  IC95 x phi [1.8651, 1.9412]
+    r    = 1.3284  IC95 x phi [1.2799, 1.3765]
+    perfil (Reff : dchi2): 1.713:916  1.732:719  1.751:552  1.770:411  1.789:294  1.808:199  1.827:124  1.846:68  1.865:29  1.884:7  1.903:0  1.922:7  1.941:27  1.960:58  1.979:101  1.998:154  2.017:217  2.036:288  2.055:367  2.074:454  2.093:548
+
+  referencia centinela (caja ancha, 4.9): r = 1.312 [1.215, 1.423]  Reff = 1.891 [1.815, 1.979]  pico ISO 51/2016

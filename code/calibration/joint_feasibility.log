@@ -1,0 +1,26 @@
+
+joint_feasibility.py -- perfil sobre gamma: CVA sola, ROK sola, conjunto
+----------------------------------------------------------------------------------------------------
+  CVA sola, gamma libre en [2.33, 21]: RMSE 6.5130  eps 4.116  gam 21.000  T_g 2.03 d  R_eff 1.1798  r 0.6043
+  ROK sola, gamma libre en [2.33, 21]: RMSE 2.1448  eps 1.750  gam 16.099  T_g 4.43 d  R_eff 1.7853  r 1.1636
+  (112 s)
+
+  192 ajustes en 276 s
+
+  PERFIL SOBRE gamma.  chi2/punto = error cuadratico medio normalizado por el
+  RMSE individual de cada region; 1.000 = tan bien como el mejor ajuste individual.
+
+   gamma  1/gam d |   CVA sola    eps    T_g    Reff |   ROK sola    eps    T_g    Reff |   CONJUNTO    eps    T_g  ReffCVA  ReffROK  rmseCVA  rmseROK
+  ----------------------------------------------------------------------------------------------------------------------------------------------------
+    2.33     3.00 |     1.0027   2.12   6.30  1.6201 |     1.1441  14.00   3.50  1.5863 |     1.0688  14.00   3.50   1.3175   1.5863   6.5368   2.2941
+    3.00     2.33 |     1.0012   2.39   5.26  1.5052 |     1.1655   1.75   6.33  2.2643 |     1.0759   1.75   6.33   1.6288   2.2643   6.5217   2.3155
+    4.00     1.75 |     1.0005   2.63   4.41  1.4149 |     1.1295   1.75   5.75  2.1243 |     1.0601   1.75   5.75   1.5636   2.1243   6.5240   2.2795
+    5.00     1.40 |     1.0002   2.81   3.89  1.3618 |     1.0985   1.75   5.40  2.0408 |     1.0468   1.75   5.40   1.5250   2.0408   6.5279   2.2480
+    7.00     1.00 |     1.0001   3.09   3.27  1.2987 |     1.0525   1.75   5.00  1.9461 |     1.0276   1.75   5.00   1.4814   1.9461   6.5362   2.2004
+   10.00     0.70 |     1.0000   3.41   2.75  1.2481 |     1.0149   1.75   4.70  1.8637 |     1.0124   1.75   4.70   1.4492   1.8637   6.5465   2.1607
+   14.00     0.50 |     1.0000   3.73   2.38  1.2120 |     1.0011   1.75   4.50  1.8045 |     1.0078   1.75   4.50   1.4279   1.8045   6.5562   2.1459
+   21.00     0.33 |     1.0000   4.12   2.03  1.1798 |     1.0030   1.75   4.33  1.7554 |     1.0104   1.75   4.33   1.4103   1.7554   6.5667   2.1480
+
+  RMSE individuales de referencia: CVA 6.5130, ROK 2.1448
+  Lectura: si la columna CONJUNTO tiene un minimo claro en gamma y las individuales
+  son planas, el ajuste conjunto determina T_g y los individuales no.

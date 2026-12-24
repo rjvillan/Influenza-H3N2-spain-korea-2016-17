@@ -1,0 +1,23 @@
+Block bootstrap of the normalised residuals, reference fit (T_g = 4 d, split 1/2)
+
+ESP: n = 33, chi2 = 76.40, r = 0.7000, Reff = 1.4400, lag-1 autocorrelation 0.590, runs 7
+   profile x phi: Reff [1.418; 1.466], width 0.0480
+   block 4 (500/500 usable, 932 s): Reff median 1.4446 [1.4138; 1.4821] sd 0.0173 width 0.0683 = 1.42 x profile | r median 0.7068 [0.6617; 0.7610] sd 0.0252
+   block 1 (200/200 usable, 415 s): Reff median 1.4414 [1.4209; 1.4672] sd 0.0121 width 0.0463 = 0.96 x profile | r median 0.7021 [0.6721; 0.7395] sd 0.0176
+   block 3 (200/200 usable, 445 s): Reff median 1.4444 [1.4132; 1.4815] sd 0.0171 width 0.0684 = 1.42 x profile | r median 0.7065 [0.6607; 0.7601] sd 0.0248
+   block 6 (200/200 usable, 479 s): Reff median 1.4448 [1.4104; 1.4828] sd 0.0189 width 0.0724 = 1.51 x profile | r median 0.7069 [0.6565; 0.7620] sd 0.0275
+
+ROK: n = 53, chi2 = 95.22, r = 1.3124, Reff = 1.8905, lag-1 autocorrelation 0.531, runs 11
+   profile x phi: Reff [1.815; 1.979], width 0.1640
+   block 4 (500/500 usable, 3935 s): Reff median 1.8870 [1.8060; 2.0035] sd 0.0450 width 0.1975 = 1.20 x profile | r median 1.3079 [1.2036; 1.4541] sd 0.0570
+   block 1 (200/200 usable, 2053 s): Reff median 1.8950 [1.8186; 1.9483] sd 0.0356 width 0.1297 = 0.79 x profile | r median 1.3181 [1.2200; 1.3853] sd 0.0455
+   block 3 (200/200 usable, 2021 s): Reff median 1.8939 [1.8036; 1.9908] sd 0.0458 width 0.1872 = 1.14 x profile | r median 1.3167 [1.2005; 1.4384] sd 0.0581
+   block 6 (200/200 usable, 1825 s): Reff median 1.8920 [1.7838; 1.9535] sd 0.0397 width 0.1697 = 1.03 x profile | r median 1.3143 [1.1746; 1.3918] sd 0.0505
+
+done
+
+Ratio ROK/ESP of Reff at fixed T_g (paired replicates, same block length); Bayesian at T_g = 4 d: 1.31 [1.25; 1.37], width 0.12
+   block 4 (500 pairs): ratio median 1.3073 [1.2378; 1.3826] width 0.1449 = 1.21 x Bayesian | sd 0.0361 | min 1.199
+   block 1 (200 pairs): ratio median 1.3093 [1.2537; 1.3542] width 0.1005 = 0.84 x Bayesian | sd 0.0274 | min 1.230
+   block 3 (200 pairs): ratio median 1.3121 [1.2372; 1.3820] width 0.1448 = 1.21 x Bayesian | sd 0.0361 | min 1.206
+   block 6 (200 pairs): ratio median 1.3114 [1.2275; 1.3625] width 0.1350 = 1.12 x Bayesian | sd 0.0341 | min 1.178

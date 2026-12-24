@@ -1,0 +1,17 @@
+ESP: suelo 0.5 % = 0.705; semanas en las que el suelo supera la mitad de sigma: 0.1 %: 4/33, 0.5 %: 16/33, 2 %: 25/33
+ROK: suelo 0.5 % = 0.236; semanas en las que el suelo supera la mitad de sigma: 0.1 %: 27/53, 0.5 %: 45/53, 2 %: 48/53
+
+ reg  suelo      chi2    phi     Reff  dReff%        r     dr%  arranques en el mismo optimo
+ ESP   0.1%   108.099  3.861   1.4474   +0.52   0.7108   +1.54  8/8
+ ESP   0.5%    76.400  2.729   1.4400   -0.00   0.7000   -0.00  8/8
+ ESP   2.0%    30.652  1.095   1.4331   -0.48   0.6899   -1.45  8/8
+ ROK   0.1%   203.958  4.249   1.9385   +2.54   1.3730   +4.62  5/8
+ ROK   0.5%    95.223  1.984   1.8905   +0.00   1.3124   +0.00  7/8
+ ROK   2.0%    23.725  0.494   1.8907   +0.01   1.3127   +0.02  7/8
+
+Corea, intervalo 95 % de Reff por perfil (umbral 3.84 x phi):
+  suelo 0.1 %: phi 4.249  IC x phi [1.8415, 2.0677] (anchura 0.2262)  nominal [1.8900, 1.9869]
+  suelo 0.5 %: phi 1.984  IC x phi [1.8118, 1.9850] (anchura 0.1733)  nominal [1.8433, 1.9535]
+  suelo 2 %: phi 0.494  IC x phi [1.8277, 1.9538] (anchura 0.1260)  nominal [1.8120, 1.9853]
+
+total 785 s

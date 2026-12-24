@@ -1,0 +1,25 @@
+A. CAJA DEL INOCULO (ROK, variante B, cota inferior 1e-9 frente a 1e-12)
+   cota 1e-09: Reff = 1.7451  IC95 x phi [1.7241, 1.7503]  ell = 1.00e-09  iota = 1.00e-09
+   cota 1e-12: Reff = 1.8905  IC95 x phi [1.8338, 1.9472]  ell = 2.29e-12  iota = 9.76e-11
+
+B. ERROR RELATIVO SUPUESTO DE LA ILI COREANA
+   rel 1 %: r = 1.1254  Reff = 1.7465  phi = 2.73  IC95 x phi [1.7255, 1.7517]
+   rel 3 %: r = 1.1235  Reff = 1.7451  phi = 2.51  IC95 x phi [1.7241, 1.7503]
+   rel 5 %: r = 1.1206  Reff = 1.7429  phi = 2.21  IC95 x phi [1.7220, 1.7481]
+
+C. DENOMINADOR COREANO: y' = y (1 + kappa f)
+   kappa 0.00: r = 1.1235  Reff = 1.7451
+   kappa 0.10: r = 1.1233  Reff = 1.7449
+   kappa 0.25: r = 1.1228  Reff = 1.7445
+   kappa 0.50: r = 1.1218  Reff = 1.7437
+
+D. MAPA DE OBSERVACION 'INSTANT' (variante B, series ponderadas)
+   ESP: r = 0.6997  Reff = 1.4398   (integral: 0.700, 1.440)
+   ROK: r = 1.1856  Reff = 1.7922   (integral: 1.124, 1.745)
+
+E. DINAMICA VITAL, MODELO COMPLETO, CVA cruda (promesa D1)
+   lambda off: RMSE = 323.06  Reff = 1.3114  Tg = 3.39 d  s0 = 0.829  (s0 NO comparable entre filas)
+   lambda on : RMSE = 323.11  Reff = 1.3065  Tg = 3.35 d  s0 = 0.843  (s0 NO comparable entre filas)
+
+F. TRUNCAR COREA (cruda, 27 semanas) EN VEZ DE PONDERAR
+   truncada: r = 1.0642  Reff = 1.7006   (ponderada: 1.124, 1.745)

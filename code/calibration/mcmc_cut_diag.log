@@ -1,0 +1,99 @@
+8 runs in 2187 s
+
+ROK T_g = 2.125 seed 901: acceptance 0.29; walkers with acc < 1 %: 0, < 5 %: 6
+   all alive walkers: Reff median 1.4276 [1.3734; 2.2139]
+   alive walkers with median Reff more than 0.15 from the ensemble median: 9
+      walker 64: median Reff 1.601, sd over kept steps 0.0009, acceptances 60 (2.0 %), median log-post -313.0 vs max -26.0 -> delta chi2/phi = 574.1
+      walker 69: median Reff 0.709, sd over kept steps 0.1143, acceptances 804 (26.8 %), median log-post -255.4 vs max -26.0 -> delta chi2/phi = 458.8
+      walker 90: median Reff 2.908, sd over kept steps 0.0004, acceptances 31 (1.0 %), median log-post -453.0 vs max -26.0 -> delta chi2/phi = 853.9
+      walker 94: median Reff 2.403, sd over kept steps 0.0001, acceptances 45 (1.5 %), median log-post -416.2 vs max -26.0 -> delta chi2/phi = 780.3
+      walker 98: median Reff 0.816, sd over kept steps 0.0883, acceptances 805 (26.8 %), median log-post -255.7 vs max -26.0 -> delta chi2/phi = 459.4
+      walker 105: median Reff 1.805, sd over kept steps 0.0007, acceptances 48 (1.6 %), median log-post -348.0 vs max -26.0 -> delta chi2/phi = 644.1
+      walker 120: median Reff 2.214, sd over kept steps 0.0004, acceptances 41 (1.4 %), median log-post -398.2 vs max -26.0 -> delta chi2/phi = 744.3
+      walker 123: median Reff 0.777, sd over kept steps 0.1518, acceptances 981 (32.7 %), median log-post -255.4 vs max -26.0 -> delta chi2/phi = 458.9
+      walker 126: median Reff 2.533, sd over kept steps 0.0002, acceptances 36 (1.2 %), median log-post -429.0 vs max -26.0 -> delta chi2/phi = 806.0
+   without them: Reff median 1.4270 [1.3901; 1.4684]
+
+ROK T_g = 2.125 seed 902: acceptance 0.28; walkers with acc < 1 %: 0, < 5 %: 7
+   all alive walkers: Reff median 1.4294 [1.3836; 3.4389]
+   alive walkers with median Reff more than 0.15 from the ensemble median: 9
+      walker 2: median Reff 0.852, sd over kept steps 0.0865, acceptances 726 (24.2 %), median log-post -255.5 vs max -26.0 -> delta chi2/phi = 459.0
+      walker 17: median Reff 2.667, sd over kept steps 0.9850, acceptances 53 (1.8 %), median log-post -441.8 vs max -26.0 -> delta chi2/phi = 831.7
+      walker 22: median Reff 3.502, sd over kept steps 0.4697, acceptances 45 (1.5 %), median log-post -475.2 vs max -26.0 -> delta chi2/phi = 898.3
+      walker 23: median Reff 2.759, sd over kept steps 0.9775, acceptances 51 (1.7 %), median log-post -468.0 vs max -26.0 -> delta chi2/phi = 884.1
+      walker 30: median Reff 1.735, sd over kept steps 0.0693, acceptances 53 (1.8 %), median log-post -342.5 vs max -26.0 -> delta chi2/phi = 632.9
+      walker 34: median Reff 3.439, sd over kept steps 0.4746, acceptances 41 (1.4 %), median log-post -472.7 vs max -26.0 -> delta chi2/phi = 893.5
+      walker 37: median Reff 0.671, sd over kept steps 0.1447, acceptances 814 (27.1 %), median log-post -255.6 vs max -26.0 -> delta chi2/phi = 459.1
+      walker 50: median Reff 4.783, sd over kept steps 0.8084, acceptances 46 (1.5 %), median log-post -487.3 vs max -26.0 -> delta chi2/phi = 922.6
+      walker 67: median Reff 1.801, sd over kept steps 1.0614, acceptances 88 (2.9 %), median log-post -354.2 vs max -26.0 -> delta chi2/phi = 656.3
+   without them: Reff median 1.4283 [1.3905; 1.4749]
+
+ROK T_g = 2.375 seed 901: acceptance 0.28; walkers with acc < 1 %: 0, < 5 %: 5
+   all alive walkers: Reff median 1.4856 [0.9207; 2.3375]
+   alive walkers with median Reff more than 0.15 from the ensemble median: 9
+      walker 81: median Reff 0.737, sd over kept steps 0.1553, acceptances 919 (30.6 %), median log-post -255.4 vs max -25.7 -> delta chi2/phi = 459.4
+      walker 83: median Reff 0.763, sd over kept steps 0.1069, acceptances 821 (27.4 %), median log-post -255.5 vs max -25.7 -> delta chi2/phi = 459.6
+      walker 100: median Reff 2.339, sd over kept steps 0.1449, acceptances 39 (1.3 %), median log-post -405.2 vs max -25.7 -> delta chi2/phi = 759.0
+      walker 103: median Reff 4.763, sd over kept steps 0.0086, acceptances 39 (1.3 %), median log-post -488.7 vs max -25.7 -> delta chi2/phi = 925.9
+      walker 105: median Reff 0.720, sd over kept steps 0.1322, acceptances 789 (26.3 %), median log-post -255.7 vs max -25.7 -> delta chi2/phi = 460.0
+      walker 106: median Reff 0.900, sd over kept steps 0.0848, acceptances 732 (24.4 %), median log-post -255.8 vs max -25.7 -> delta chi2/phi = 460.2
+      walker 109: median Reff 2.714, sd over kept steps 0.1843, acceptances 40 (1.3 %), median log-post -435.6 vs max -25.7 -> delta chi2/phi = 819.7
+      walker 117: median Reff 1.777, sd over kept steps 0.1811, acceptances 44 (1.5 %), median log-post -330.7 vs max -25.7 -> delta chi2/phi = 609.9
+      walker 125: median Reff 1.797, sd over kept steps 0.1200, acceptances 56 (1.9 %), median log-post -340.0 vs max -25.7 -> delta chi2/phi = 628.5
+   without them: Reff median 1.4854 [1.4422; 1.5394]
+
+ROK T_g = 2.375 seed 902: acceptance 0.30; walkers with acc < 1 %: 0, < 5 %: 2
+   all alive walkers: Reff median 1.4846 [1.4398; 1.5603]
+   alive walkers with median Reff more than 0.15 from the ensemble median: 2
+      walker 21: median Reff 4.642, sd over kept steps 0.0215, acceptances 60 (2.0 %), median log-post -492.9 vs max -25.7 -> delta chi2/phi = 934.3
+      walker 109: median Reff 4.573, sd over kept steps 0.0176, acceptances 49 (1.6 %), median log-post -490.1 vs max -25.7 -> delta chi2/phi = 928.7
+   without them: Reff median 1.4842 [1.4397; 1.5368]
+
+ROK T_g = 2.625 seed 901: acceptance 0.31; walkers with acc < 1 %: 0, < 5 %: 3
+   all alive walkers: Reff median 1.5428 [1.4908; 1.6112]
+   alive walkers with median Reff more than 0.15 from the ensemble median: 2
+      walker 49: median Reff 0.720, sd over kept steps 0.1395, acceptances 829 (27.6 %), median log-post -255.5 vs max -25.5 -> delta chi2/phi = 460.0
+      walker 86: median Reff 1.834, sd over kept steps 0.1163, acceptances 96 (3.2 %), median log-post -365.2 vs max -25.5 -> delta chi2/phi = 679.5
+   without them: Reff median 1.5428 [1.4950; 1.6027]
+
+ROK T_g = 2.625 seed 902: acceptance 0.29; walkers with acc < 1 %: 0, < 5 %: 4
+   all alive walkers: Reff median 1.5436 [0.7964; 1.8752]
+   alive walkers with median Reff more than 0.15 from the ensemble median: 10
+      walker 2: median Reff 0.726, sd over kept steps 0.1520, acceptances 839 (28.0 %), median log-post -255.5 vs max -25.5 -> delta chi2/phi = 460.0
+      walker 22: median Reff 1.973, sd over kept steps 0.1679, acceptances 155 (5.2 %), median log-post -355.1 vs max -25.5 -> delta chi2/phi = 659.2
+      walker 31: median Reff 2.342, sd over kept steps 0.0021, acceptances 47 (1.6 %), median log-post -408.9 vs max -25.5 -> delta chi2/phi = 766.8
+      walker 35: median Reff 0.755, sd over kept steps 0.1665, acceptances 832 (27.7 %), median log-post -255.4 vs max -25.5 -> delta chi2/phi = 460.0
+      walker 38: median Reff 0.695, sd over kept steps 0.1418, acceptances 934 (31.1 %), median log-post -255.5 vs max -25.5 -> delta chi2/phi = 460.1
+      walker 39: median Reff 3.534, sd over kept steps 0.0006, acceptances 32 (1.1 %), median log-post -471.9 vs max -25.5 -> delta chi2/phi = 892.8
+      walker 52: median Reff 1.875, sd over kept steps 0.0949, acceptances 91 (3.0 %), median log-post -339.2 vs max -25.5 -> delta chi2/phi = 627.4
+      walker 57: median Reff 1.814, sd over kept steps 0.0006, acceptances 42 (1.4 %), median log-post -334.2 vs max -25.5 -> delta chi2/phi = 617.6
+      walker 60: median Reff 0.693, sd over kept steps 0.1425, acceptances 909 (30.3 %), median log-post -255.5 vs max -25.5 -> delta chi2/phi = 460.1
+      walker 87: median Reff 0.799, sd over kept steps 0.1714, acceptances 787 (26.2 %), median log-post -255.6 vs max -25.5 -> delta chi2/phi = 460.3
+   without them: Reff median 1.5437 [1.4953; 1.5980]
+
+ROK T_g = 2.875 seed 901: acceptance 0.27; walkers with acc < 1 %: 3, < 5 %: 9
+   all alive walkers: Reff median 1.6025 [0.8607; 2.2908]
+   alive walkers with median Reff more than 0.15 from the ensemble median: 11
+      walker 12: median Reff 0.822, sd over kept steps 0.2836, acceptances 693 (23.1 %), median log-post -255.4 vs max -25.2 -> delta chi2/phi = 460.4
+      walker 65: median Reff 2.489, sd over kept steps 0.0007, acceptances 31 (1.0 %), median log-post -411.6 vs max -25.2 -> delta chi2/phi = 772.7
+      walker 73: median Reff 0.798, sd over kept steps 0.1826, acceptances 838 (27.9 %), median log-post -255.5 vs max -25.2 -> delta chi2/phi = 460.7
+      walker 76: median Reff 2.658, sd over kept steps 0.0004, acceptances 33 (1.1 %), median log-post -413.1 vs max -25.2 -> delta chi2/phi = 775.9
+      walker 87: median Reff 2.127, sd over kept steps 0.0008, acceptances 51 (1.7 %), median log-post -370.6 vs max -25.2 -> delta chi2/phi = 690.9
+      walker 101: median Reff 2.087, sd over kept steps 0.0002, acceptances 35 (1.2 %), median log-post -372.2 vs max -25.2 -> delta chi2/phi = 693.9
+      walker 107: median Reff 0.736, sd over kept steps 0.1680, acceptances 910 (30.3 %), median log-post -255.5 vs max -25.2 -> delta chi2/phi = 460.6
+      walker 109: median Reff 2.418, sd over kept steps 0.0000, acceptances 32 (1.1 %), median log-post -396.8 vs max -25.2 -> delta chi2/phi = 743.2
+      walker 118: median Reff 2.291, sd over kept steps 0.0002, acceptances 39 (1.3 %), median log-post -388.7 vs max -25.2 -> delta chi2/phi = 727.1
+      walker 119: median Reff 0.848, sd over kept steps 0.1742, acceptances 844 (28.1 %), median log-post -255.5 vs max -25.2 -> delta chi2/phi = 460.6
+      walker 122: median Reff 0.772, sd over kept steps 0.1666, acceptances 761 (25.4 %), median log-post -255.7 vs max -25.2 -> delta chi2/phi = 461.0
+   without them: Reff median 1.6022 [1.5489; 1.6613]
+
+ROK T_g = 2.875 seed 902: acceptance 0.29; walkers with acc < 1 %: 3, < 5 %: 4
+   all alive walkers: Reff median 1.6017 [0.8510; 1.6677]
+   alive walkers with median Reff more than 0.15 from the ensemble median: 6
+      walker 6: median Reff 0.694, sd over kept steps 0.1747, acceptances 749 (25.0 %), median log-post -256.3 vs max -25.2 -> delta chi2/phi = 462.2
+      walker 23: median Reff 0.994, sd over kept steps 0.0837, acceptances 720 (24.0 %), median log-post -255.4 vs max -25.2 -> delta chi2/phi = 460.5
+      walker 32: median Reff 0.646, sd over kept steps 0.1464, acceptances 839 (28.0 %), median log-post -255.4 vs max -25.2 -> delta chi2/phi = 460.4
+      walker 38: median Reff 0.835, sd over kept steps 0.1248, acceptances 809 (27.0 %), median log-post -255.8 vs max -25.2 -> delta chi2/phi = 461.1
+      walker 44: median Reff 0.730, sd over kept steps 0.1442, acceptances 862 (28.7 %), median log-post -255.5 vs max -25.2 -> delta chi2/phi = 460.6
+      walker 57: median Reff 1.854, sd over kept steps 0.0006, acceptances 41 (1.4 %), median log-post -336.2 vs max -25.2 -> delta chi2/phi = 622.0
+   without them: Reff median 1.6029 [1.5485; 1.6632]

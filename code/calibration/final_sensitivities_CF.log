@@ -1,0 +1,17 @@
+
+C. DENOMINADOR COREANO: y' = y (1 + kappa f)
+   kappa 0.00: r = 1.1235  Reff = 1.7451
+   kappa 0.10: r = 1.1233  Reff = 1.7449
+   kappa 0.25: r = 1.1228  Reff = 1.7445
+   kappa 0.50: r = 1.1218  Reff = 1.7437
+
+D. MAPA DE OBSERVACION 'INSTANT' (variante B, series ponderadas)
+   ESP: r = 0.6997  Reff = 1.4398   (integral: 0.700, 1.440)
+   ROK: r = 1.1856  Reff = 1.7922   (integral: 1.124, 1.745)
+
+E. DINAMICA VITAL, MODELO COMPLETO, CVA cruda (promesa D1)
+   lambda off: RMSE = 323.06  Reff = 1.3114  Tg = 3.39 d  s0 = 0.829  (s0 NO comparable entre filas)
+   lambda on : RMSE = 323.11  Reff = 1.3065  Tg = 3.35 d  s0 = 0.843  (s0 NO comparable entre filas)
+
+F. TRUNCAR COREA (cruda, 27 semanas) EN VEZ DE PONDERAR
+   truncada: r = 1.0642  Reff = 1.7006   (ponderada: 1.124, 1.745)
