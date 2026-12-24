@@ -1,0 +1,7 @@
+Cut posterior at the ends of the band, T_g = [2.0, 4.5] d; 4 runs in 2179 s wall
+ESP T_g = 2.0 d: optimum chi2 70.18 (Reff 1.2069); Reff median 1.2087 [1.1974; 1.2213]  acceptance 0.41  R-hat 1.032  samples 51,200  excluded: frozen 0, far 0  log-post max -12.9 (optimum -12.9)  (1725 s)
+ESP T_g = 4.5 d: optimum chi2 77.97 (Reff 1.5024); Reff median 1.5073 [1.4779; 1.5396]  acceptance 0.42  R-hat 0.985  samples 51,200  excluded: frozen 0, far 0  log-post max -14.3 (optimum -14.3)  (1362 s)
+ROK T_g = 2.0 d: optimum chi2 103.57 (Reff 1.4011); Reff median 1.3993 [1.3655; 1.4371]  acceptance 0.34  R-hat 0.998  samples 51,200  excluded: frozen 0, far 0  log-post max -26.2 (optimum -26.2)  (2172 s)
+ROK T_g = 4.5 d: optimum chi2 93.33 (Reff 2.0271); Reff median 2.0238 [1.9287; 2.1319]  acceptance 0.34  R-hat 0.991  samples 51,200  excluded: frozen 0, far 0  log-post max -23.6 (optimum -23.6)  (2179 s)
+ratio ROK/ESP at T_g = 2.0: median 1.1576 [1.1273; 1.1906]
+ratio ROK/ESP at T_g = 4.5: median 1.3425 [1.2735; 1.4192]
