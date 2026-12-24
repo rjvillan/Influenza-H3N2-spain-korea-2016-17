@@ -1,0 +1,76 @@
+# CVA_data.txt
+# Valencian Community (Spain), 2016-2017 influenza season.
+# Weekly influenza-like illness (ILI) incidence rate, cases per 100,000, over
+# the population covered by the sentinel physician network (RCSCV).
+#
+# PROVENANCE. Digitized from Figure 4 (p. 32) of the surveillance report
+#   "Informes de Salud n. 150. Prevencion y vigilancia de la gripe en la
+#   Comunitat Valenciana. Temporada 2016-2017", Generalitat Valenciana, 2017
+#   (CVA_source_data_IS-150.pdf, same directory).
+#   Reproducible script: digitaliza_CVA_IS150.py (comments in Spanish).
+#
+#   Figure 4 was preferred over Figure 1 because its left axis spans 0-200
+#   instead of 0-600, giving 0.85 units per pixel instead of 2.16.
+#
+# VALIDATION. The digitized peak is 165.5 per 100,000 in week 4 of 2017; the
+#   report states 165.1 for that same week (pp. 15 and 28). An independent
+#   digitization of Figure 1 reproduces the whole series with an RMS deviation
+#   of 1.45 per 100,000 and a peak of 165.7. The horizontal scale is anchored
+#   externally: the report dates the first viral isolate to 9 Nov 2016 (week
+#   45) and the last to 13 Mar 2017 (week 11), which is exactly where the
+#   first and last detection bars sit.
+#
+# UNCERTAINTY. +/- 1 case per 100,000, roughly one pixel. Values below 2 per
+#   100,000 blend into the axis and indicate order of magnitude only. One
+#   decimal place is reported; two would be false precision.
+#
+# WEEKS. ISO 8601. The report confirms the convention: week 40 of 2016 began
+#   on 3 October 2016 and week 20 of 2017 ended on 21 May 2017. The series has
+#   33 consecutive weekly observations.
+#
+# DENOMINATOR. The rate is NOT computed over a constant population. The 54
+#   sentinel physicians cover 66,942 inhabitants, but weekly reporting coverage
+#   averaged 87% and varies from week to week (Figure 5 of the report), so the
+#   effective denominator is the population actually covered each week. The
+#   series sums to 1195.1 per 100,000 while the 724 reported episodes over
+#   66,942 inhabitants give 1081.5, implying a mean effective coverage of
+#   90.5%, consistent with the reported figure.
+#
+# The last column records the value used in the earlier digitization, which is
+# what the currently published parameter estimates were fitted to. It is kept
+# for traceability; do not read it as data.
+#
+# iso_week  year  cases_per_100k    superseded
+40  2016      2.2          # 2.17
+41  2016      1.8          # 2.72
+42  2016     12.0          # 12.36
+43  2016      3.0          # 3.94
+44  2016     11.6          # 12.64
+45  2016     11.5          # 12.50
+46  2016      8.2          # 9.92
+47  2016     21.6          # 23.51
+48  2016     22.6          # 22.96
+49  2016     10.2          # 10.33
+50  2016     19.3          # 20.92
+51  2016     22.9          # 23.10
+52  2016     51.9          # 53.53
+1   2017     62.9          # 63.86
+2   2017    120.6          # 122.69
+3   2017    132.9          # 135.19
+4   2017    165.5          # 166.71
+5   2017    134.9          # 134.10
+6   2017    123.5          # 124.18
+7   2017     89.6          # 87.77
+8   2017     63.9          # 63.45
+9   2017     41.2          # 39.54
+10  2017     23.4          # 22.83
+11  2017     12.8          # 9.78
+12  2017      7.9          # 7.20
+13  2017      5.4          # 5.98
+14  2017      3.1          # 3.94
+15  2017      1.4          # 2.45
+16  2017      3.5          # 4.21
+17  2017      1.4          # 2.04
+18  2017      0.5          # 1.36
+19  2017      1.4          # 2.58
+20  2017      0.5          # 0.41

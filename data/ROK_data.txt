@@ -1,0 +1,93 @@
+# ROK_data.txt
+# Republic of Korea, 2016-2017 influenza season.
+# Weekly influenza-like illness (ILI) cases per 1,000 outpatient consultations.
+# Source: KDCA national influenza surveillance system, spreadsheet
+#   WeeklyILI_Korea.xlsx (same directory), row "2016-2017 절기". This file is
+#   generated directly from that spreadsheet.
+#
+# WEEK LABELS CORRECTED. The KDCA spreadsheet numbers weeks Sunday-to-Saturday
+#   and assigns week 1 to the week containing 1 January. Under that convention
+#   2016 has 53 weeks, and the spreadsheet does carry a 53주 column with the
+#   value 63.5. Of the twelve seasons in the sheet, only 2016-2017 and
+#   2022-2023 have a value in 53주 - precisely the two cases where that
+#   convention yields 53 weeks (2016 and 2022). The column is genuine, not an
+#   artifact.
+#
+#   An earlier version of this file relabeled 53주/2016 as week 1 of 2017 and
+#   shifted every later label by one. Checked row by row, the result was that
+#   all 53 labels ran one unit above the corresponding ISO week, without a
+#   single exception. The values and their order were always correct, so model
+#   fits were never affected; only the calendar was wrong.
+#
+#   Each observation is now labeled with the ISO 8601 week covering its dates,
+#   which is the convention of the Valencian Community series. The operation
+#   amounts to subtracting 1 from every label of the earlier file.
+#
+#   A residual one-day offset remains and is not corrected: the Korean week
+#   runs Sunday to Saturday and the ISO week Monday to Sunday.
+#
+# CONSEQUENCES. The main peak (86.2) falls in ISO week 51 of 2016 (18-24
+#   December), not week 52. The secondary peak, driven by influenza B, falls in
+#   ISO weeks 14-15 of 2017. The interval between the Korean and Valencian
+#   peaks is therefore 5 weeks (35 days), not 4.
+#
+# 53 consecutive weekly observations, from ISO week 35 of 2016 to ISO week 35
+# of 2017.
+#
+# The trailing columns record the start date of the Korean week and the
+# original KDCA label. They are kept for traceability, not as data.
+#
+# iso_week  year  ili_per_1000    week_start   kdca_label
+35  2016     3.8      # 2016-08-28  36주/2016
+36  2016     4.6      # 2016-09-04  37주/2016
+37  2016     3.9      # 2016-09-11  38주/2016
+38  2016     3.9      # 2016-09-18  39주/2016
+39  2016     4.2      # 2016-09-25  40주/2016
+40  2016     3.7      # 2016-10-02  41주/2016
+41  2016     3.7      # 2016-10-09  42주/2016
+42  2016     4.0      # 2016-10-16  43주/2016
+43  2016     4.8      # 2016-10-23  44주/2016
+44  2016     4.2      # 2016-10-30  45주/2016
+45  2016     4.5      # 2016-11-06  46주/2016
+46  2016     5.9      # 2016-11-13  47주/2016
+47  2016     7.3      # 2016-11-20  48주/2016
+48  2016    13.3      # 2016-11-27  49주/2016
+49  2016    34.8      # 2016-12-04  50주/2016
+50  2016    61.8      # 2016-12-11  51주/2016
+51  2016    86.2      # 2016-12-18  52주/2016
+52  2016    63.5      # 2016-12-25  53주/2016
+1   2017    39.4      # 2017-01-01  1주/2017
+2   2017    23.9      # 2017-01-08  2주/2017
+3   2017    17.0      # 2017-01-15  3주/2017
+4   2017    12.5      # 2017-01-22  4주/2017
+5   2017     9.9      # 2017-01-29  5주/2017
+6   2017     9.0      # 2017-02-05  6주/2017
+7   2017     7.1      # 2017-02-12  7주/2017
+8   2017     6.7      # 2017-02-19  8주/2017
+9   2017     6.1      # 2017-02-26  9주/2017
+10  2017     7.0      # 2017-03-05  10주/2017
+11  2017     9.3      # 2017-03-12  11주/2017
+12  2017    13.2      # 2017-03-19  12주/2017
+13  2017    13.7      # 2017-03-26  13주/2017
+14  2017    16.7      # 2017-04-02  14주/2017
+15  2017    15.8      # 2017-04-09  15주/2017
+16  2017    14.5      # 2017-04-16  16주/2017
+17  2017    13.3      # 2017-04-23  17주/2017
+18  2017     9.5      # 2017-04-30  18주/2017
+19  2017     6.8      # 2017-05-07  19주/2017
+20  2017     7.6      # 2017-05-14  20주/2017
+21  2017     6.7      # 2017-05-21  21주/2017
+22  2017     4.9      # 2017-05-28  22주/2017
+23  2017     5.1      # 2017-06-04  23주/2017
+24  2017     5.6      # 2017-06-11  24주/2017
+25  2017     5.7      # 2017-06-18  25주/2017
+26  2017     5.3      # 2017-06-25  26주/2017
+27  2017     5.8      # 2017-07-02  27주/2017
+28  2017     6.2      # 2017-07-09  28주/2017
+29  2017     6.3      # 2017-07-16  29주/2017
+30  2017     4.3      # 2017-07-23  30주/2017
+31  2017     4.5      # 2017-07-30  31주/2017
+32  2017     4.4      # 2017-08-06  32주/2017
+33  2017     3.8      # 2017-08-13  33주/2017
+34  2017     5.2      # 2017-08-20  34주/2017
+35  2017     4.8      # 2017-08-27  35주/2017

@@ -1,0 +1,46 @@
+# ESP_ILI_FluID.txt
+# Spain, 2016-2017 influenza season, national sentinel network (ScVGE/ISCIII)
+# as reported to WHO FluID. Weekly influenza-like illness cases and covered
+# population, all ages; rate per 100,000 = ILI_CASE / ILI_POP_COV * 1e5.
+#
+# SOURCE. WHO FluID, public xMart OData endpoint
+#   https://xmart-api-public.who.int/FLUMART/VIW_FID_EPI
+#   Verbatim API response kept as FluID_ESP_2016-2017_raw.csv (same directory),
+#   which also carries the series by age group (0-4, 5-14, 15-64, 65+).
+# Downloaded 27 August 2026 to decide whether the comparison should be made at
+# national (Spain-Korea) rather than regional (CVA-Korea) level.
+#
+# iso_week  year  ili_cases  pop_covered  rate_per_100k
+40  2016      47    751976       6.3
+41  2016      64    728948       8.8
+42  2016      91    816335      11.1
+43  2016      79    792156      10.0
+44  2016      83    760152      10.9
+45  2016     159    833361      19.1
+46  2016     210    866886      24.2
+47  2016     268    873257      30.7
+48  2016     297    799536      37.1
+49  2016     207    628296      32.9
+50  2016     550    861955      63.8
+51  2016     732    796514      91.9
+52  2016     851    585470     145.4
+ 1  2017    1041    567272     183.5
+ 2  2017    1901    831759     228.6
+ 3  2017    1973    861200     229.1
+ 4  2017    1641    849601     193.1
+ 5  2017    1172    855340     137.0
+ 6  2017     746    846267      88.2
+ 7  2017     431    833279      51.7
+ 8  2017     265    821923      32.2
+ 9  2017     155    812351      19.1
+10  2017     114    836954      13.6
+11  2017      79    810027       9.8
+12  2017      68    758973       9.0
+13  2017      44    798763       5.5
+14  2017      43    785629       5.5
+15  2017      14    635421       2.2
+16  2017      25    761078       3.3
+17  2017      34    781454       4.4
+18  2017      16    700992       2.3
+19  2017      17    758961       2.2
+20  2017      13    722606       1.8
